@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Motors™ | Premium Superbike Showroom - Book Test Ride Today</title>
+    <meta name="description" content="Authorized motorcycle showroom featuring sport bikes, cruisers, and superbikes. Book your free test ride today. Best prices, EMI options available.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+        .reveal.visible { opacity: 1; transform: none; }
+        .blob { position: absolute; border-radius: 9999px; filter: blur(80px); opacity: .25; pointer-events: none; }
+        @keyframes pulse-glow { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+        .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    </style>
+<style id="ux-upgrade">
+
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
+#themeToggle{transition:transform .2s ease}
+#themeToggle:hover{transform:scale(1.12)}
+html.theme-dark{color-scheme:dark}
+html.theme-dark .mesh-gradient{background-image:none!important}
+html.theme-dark .bg-neutral-800{background-color:rgba(28,39,64,1)!important}
+html.theme-dark .bg-neutral-900{background-color:rgba(20,29,51,1)!important}
+html.theme-dark .bg-neutral-900\/60{background-color:rgba(20,29,51,0.6)!important}
+html.theme-dark .bg-neutral-900\/80{background-color:rgba(20,29,51,0.8)!important}
+html.theme-dark .bg-neutral-900\/95{background-color:rgba(20,29,51,0.95)!important}
+html.theme-dark .bg-neutral-950{background-color:rgba(8,12,22,1)!important}
+html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
+html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
+html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
+html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
+html.theme-dark .from-neutral-950{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
+html.theme-dark .text-gray-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-red-600{color:#fca5a5!important}
+html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
+html.theme-dark .to-neutral-800{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .to-neutral-950\/50{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .via-neutral-950\/85{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark body{background-color:#000!important}
+html.theme-dark .bg-zinc-900{background-color:#0a0a0a!important}
+html.theme-dark .bg-zinc-950{background-color:#000!important}
+html.theme-dark .bg-neutral-900{background-color:#0a0a0a!important}
+html.theme-dark .bg-neutral-950{background-color:#000!important}
+html.theme-dark .bg-slate-900{background-color:#0a0a0a!important}
+html.theme-dark .bg-slate-950{background-color:#000!important}
+
+
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
+@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
+.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
+</style>
+</head>
+<body class="bg-neutral-950 text-white antialiased overflow-x-hidden">
+    <div class="blob w-[600px] h-[600px] bg-red-600/20 -top-52 left-1/4"></div>
+    <div class="blob w-[500px] h-[500px] bg-orange-600/15 top-1/2 -right-64"></div>
+
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-neutral-900 text-red-500 px-6 py-4 rounded-2xl shadow-2xl border border-neutral-800">
+        <span id="toast-message" class="text-sm font-bold">Booked!</span>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-neutral-900/95 backdrop-blur-xl border-b border-neutral-800 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black italic text-red-600 cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">VELOCITY<span class="text-white">MOTORS</span></div>
+            <nav class="hidden md:flex space-x-6 text-sm font-bold uppercase tracking-wider text-neutral-400">
+                <a href="#models" class="hover:text-red-500 transition">Superbikes</a>
+                <a href="#specs" class="hover:text-red-500 transition">Specs</a>
+                <a href="#finance" class="hover:text-red-500 transition">Finance</a>
+                <a href="#testride" class="hover:text-red-500 transition">Test Ride</a>
+            </nav>
+            <a href="#testride" class="bg-red-600 text-white px-5 py-2.5 rounded-xl text-sm font-black uppercase hover:bg-red-500 transition shadow-lg shadow-red-600/30">Book Test Ride</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative min-h-[85vh] flex items-center justify-center text-center px-6 bg-[url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center bg-zoom">
+        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/85 to-neutral-950/50"></div>
+        <div class="relative max-w-5xl mx-auto py-20">
+            <!-- Trust Badges -->
+            <div class="flex flex-wrap justify-center gap-4 mb-6">
+                <span class="bg-neutral-900/80 text-green-400 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-green-500/30">✓ Authorized Dealer</span>
+                <span class="bg-neutral-900/80 text-blue-400 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-blue-500/30">✓ 500+ Bikes Sold</span>
+                <span class="bg-neutral-900/80 text-yellow-400 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-yellow-500/30">⭐ 4.8 Rating</span>
+            </div>
+            <span class="bg-red-600 text-white text-xs font-black uppercase tracking-widest px-4 py-2 rounded-full border border-red-500 shadow-lg pulse-glow">🔥 Limited Time Offer</span>
+            <h1 class="text-4xl md:text-7xl font-black uppercase tracking-tight mt-6 leading-none">Ride the Future of <span class="text-red-500">Speed</span></h1>
+            <p class="text-white mt-6 text-lg md:text-xl max-w-2xl mx-auto">Experience raw power, cutting-edge aerodynamics, and unmatched track performance. Your dream bike awaits.</p>
+            
+            <!-- Stats Counter -->
+            <div class="flex flex-wrap justify-center gap-8 mt-10 text-center">
+                <div><div class="text-3xl font-black text-red-500">50+</div><div class="text-xs text-neutral-400 uppercase tracking-wider">Bikes in Stock</div></div>
+                <div><div class="text-3xl font-black text-red-500">1000+</div><div class="text-xs text-neutral-400 uppercase tracking-wider">Test Rides</div></div>
+                <div><div class="text-3xl font-black text-red-500">98%</div><div class="text-xs text-neutral-400 uppercase tracking-wider">Happy Riders</div></div>
+            </div>
+            
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#testride" class="bg-red-600 text-white px-8 py-4 rounded-xl font-black uppercase tracking-wider hover:bg-red-500 transition shadow-2xl shadow-red-600/30 inline-block">Book Free Test Ride</a>
+                <a href="#models" class="bg-neutral-800 text-white px-8 py-4 rounded-xl font-black uppercase tracking-wider hover:bg-neutral-700 transition border border-neutral-700 inline-block">View All Models</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bike Models Section -->
+    <section id="models" class="py-24 bg-neutral-900 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-red-500 text-xs font-black uppercase tracking-widest bg-red-600/10 px-4 py-2 rounded-full border border-red-600/20">Our Collection</span>
+                <h2 class="text-4xl font-black uppercase tracking-tight mt-4">Featured Superbikes</h2>
+                <p class="text-white mt-3 text-lg">Choose from our premium selection of high-performance motorcycles</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Bike 1 -->
+                <div class="reveal bg-neutral-800 rounded-2xl overflow-hidden border border-neutral-700 hover:border-red-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-red-600/20 transition duration-300 group">
+                    <div class="relative h-56 bg-gradient-to-br from-neutral-700 to-neutral-800 flex items-center justify-center">
+                        <span class="absolute top-4 left-4 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">BEST SELLER</span>
+                        <div class="text-6xl">🏍️</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-black uppercase text-white">Ninja ZX-10R</h3>
+                        <p class="text-gray-300 text-sm mt-1">998cc | 197 HP | 299 km/h</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="w-6 h-6 rounded-full bg-green-500 border-2 border-white cursor-pointer"></span>
+                            <span class="w-6 h-6 rounded-full bg-red-500 border-2 border-neutral-600 cursor-pointer"></span>
+                            <span class="w-6 h-6 rounded-full bg-blue-500 border-2 border-neutral-600 cursor-pointer"></span>
+                        </div>
+                        <div class="flex justify-between items-center mt-6">
+                            <div>
+                                <p class="text-gray-400 text-xs uppercase">Starting at</p>
+                                <p class="text-2xl font-black text-red-500">$14,999</p>
+                            </div>
+                            <a href="#testride" class="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold uppercase hover:bg-red-500 transition">Book Test Ride</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bike 2 -->
+                <div class="reveal bg-neutral-800 rounded-2xl overflow-hidden border border-neutral-700 hover:border-red-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-red-600/20 transition duration-300 group">
+                    <div class="relative h-56 bg-gradient-to-br from-neutral-700 to-neutral-800 flex items-center justify-center">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">NEW ARRIVAL</span>
+                        <div class="text-6xl">🏎️</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-black uppercase text-white">YZF-R1M</h3>
+                        <p class="text-gray-300 text-sm mt-1">998cc | 200 HP | 299 km/h</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="w-6 h-6 rounded-full bg-gray-500 border-2 border-white cursor-pointer"></span>
+                            <span class="w-6 h-6 rounded-full bg-yellow-500 border-2 border-neutral-600 cursor-pointer"></span>
+                        </div>
+                        <div class="flex justify-between items-center mt-6">
+                            <div>
+                                <p class="text-gray-400 text-xs uppercase">Starting at</p>
+                                <p class="text-2xl font-black text-red-500">$18,499</p>
+                            </div>
+                            <a href="#testride" class="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold uppercase hover:bg-red-500 transition">Book Test Ride</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bike 3 -->
+                <div class="reveal bg-neutral-800 rounded-2xl overflow-hidden border border-neutral-700 hover:border-red-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-red-600/20 transition duration-300 group">
+                    <div class="relative h-56 bg-gradient-to-br from-neutral-700 to-neutral-800 flex items-center justify-center">
+                        <span class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">LIMITED EDITION</span>
+                        <div class="text-6xl">⚡</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-black uppercase text-white">Panigale V4S</h3>
+                        <p class="text-gray-300 text-sm mt-1">1103cc | 214 HP | 299 km/h</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="w-6 h-6 rounded-full bg-red-600 border-2 border-white cursor-pointer"></span>
+                            <span class="w-6 h-6 rounded-full bg-white border-2 border-neutral-600 cursor-pointer"></span>
+                        </div>
+                        <div class="flex justify-between items-center mt-6">
+                            <div>
+                                <p class="text-gray-400 text-xs uppercase">Starting at</p>
+                                <p class="text-2xl font-black text-red-500">$28,995</p>
+                            </div>
+                            <a href="#testride" class="bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold uppercase hover:bg-red-500 transition">Book Test Ride</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="py-24 bg-neutral-950 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-red-500 text-xs font-black uppercase tracking-widest bg-red-600/10 px-4 py-2 rounded-full border border-red-600/20">Engineering Excellence</span>
+                <h2 class="text-4xl font-black uppercase tracking-tight mt-4">Technical Specifications</h2>
+                <p class="text-white mt-3 text-lg">Compare our top models and find your perfect match</p>
+            </div>
+            
+            <div class="overflow-x-auto reveal">
+                <table class="w-full text-left bg-neutral-900/60 rounded-2xl overflow-hidden border border-neutral-800">
+                    <thead>
+                        <tr class="border-b border-neutral-800">
+                            <th class="py-4 px-4 text-neutral-400 text-sm uppercase tracking-wider">Specification</th>
+                            <th class="py-4 px-4 text-red-500 font-black text-sm uppercase">Ninja ZX-10R</th>
+                            <th class="py-4 px-4 text-blue-500 font-black text-sm uppercase">YZF-R1M</th>
+                            <th class="py-4 px-4 text-purple-500 font-black text-sm uppercase">Panigale V4S</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-white">
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Engine</td>
+                            <td class="py-4 px-4">998cc Inline-4</td>
+                            <td class="py-4 px-4">998cc Inline-4</td>
+                            <td class="py-4 px-4">1103cc V4</td>
+                        </tr>
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Power</td>
+                            <td class="py-4 px-4">197 HP @ 14,000 RPM</td>
+                            <td class="py-4 px-4">200 HP @ 14,500 RPM</td>
+                            <td class="py-4 px-4">214 HP @ 13,000 RPM</td>
+                        </tr>
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Torque</td>
+                            <td class="py-4 px-4">114 Nm</td>
+                            <td class="py-4 px-4">112 Nm</td>
+                            <td class="py-4 px-4">124 Nm</td>
+                        </tr>
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Top Speed</td>
+                            <td class="py-4 px-4">299 km/h</td>
+                            <td class="py-4 px-4">299 km/h</td>
+                            <td class="py-4 px-4">299 km/h</td>
+                        </tr>
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Mileage</td>
+                            <td class="py-4 px-4">15-18 kmpl</td>
+                            <td class="py-4 px-4">14-17 kmpl</td>
+                            <td class="py-4 px-4">12-15 kmpl</td>
+                        </tr>
+                        <tr class="border-b border-neutral-800/50">
+                            <td class="py-4 px-4 font-bold text-gray-300">Weight</td>
+                            <td class="py-4 px-4">207 kg</td>
+                            <td class="py-4 px-4">202 kg</td>
+                            <td class="py-4 px-4">205 kg</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance Calculator -->
+    <section id="finance" class="py-24 bg-neutral-900 border-t border-neutral-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-red-500 text-xs font-black uppercase tracking-widest bg-red-600/10 px-4 py-2 rounded-full border border-red-600/20">Easy Finance</span>
+                <h2 class="text-4xl font-black uppercase tracking-tight mt-4">EMI Calculator</h2>
+                <p class="text-white mt-3 text-lg">Calculate your monthly payments</p>
+            </div>
+            
+            <div class="bg-neutral-800 rounded-2xl p-8 border border-neutral-700">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Bike Price ($)</label>
+                        <input type="number" id="bikePrice" value="15000" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none" onchange="calculateEMI()">
+                    </div>
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Down Payment ($)</label>
+                        <input type="number" id="downPayment" value="3000" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none" onchange="calculateEMI()">
+                    </div>
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Interest Rate (%)</label>
+                        <input type="number" id="interestRate" value="8.5" step="0.1" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none" onchange="calculateEMI()">
+                    </div>
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Loan Tenure (Months)</label>
+                        <input type="number" id="tenure" value="36" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none" onchange="calculateEMI()">
+                    </div>
+                </div>
+                <div class="bg-red-600/20 border border-red-600/30 rounded-xl p-6 text-center">
+                    <p class="text-white text-sm uppercase tracking-wider">Monthly EMI</p>
+                    <p id="emiResult" class="text-4xl font-black text-red-500 mt-2">$386</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Ride Section -->
+    <section id="testride" class="py-24 bg-neutral-950 border-t border-neutral-800">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-red-500 text-xs font-black uppercase tracking-widest bg-red-600/10 px-4 py-2 rounded-full border border-red-600/20">Experience Power</span>
+                <h2 class="text-4xl font-black uppercase tracking-tight mt-4">Book Your Test Ride</h2>
+                <p class="text-white mt-3 text-lg">Select your preferred model and experience adrenaline firsthand</p>
+            </div>
+            
+            <div class="bg-neutral-900 rounded-2xl p-8 border border-neutral-800">
+                <div class="space-y-6">
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Full Name *</label>
+                        <input type="text" id="customerName" placeholder="Enter your name" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="text-white text-sm uppercase tracking-wider mb-2 block">Phone Number *</label>
+                            <input type="tel" id="customerPhone" placeholder="Your phone number" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="text-white text-sm uppercase tracking-wider mb-2 block">Email</label>
+                            <input type="email" id="customerEmail" placeholder="Your email" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="text-white text-sm uppercase tracking-wider mb-2 block">Select Bike Model *</label>
+                        <select id="bikeModel" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                            <option value="">Choose a model</option>
+                            <option value="Ninja ZX-10R">Ninja ZX-10R - $14,999</option>
+                            <option value="YZF-R1M">YZF-R1M - $18,499</option>
+                            <option value="Panigale V4S">Panigale V4S - $28,995</option>
+                        </select>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="text-white text-sm uppercase tracking-wider mb-2 block">Preferred Date *</label>
+                            <input type="date" id="preferredDate" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="text-white text-sm uppercase tracking-wider mb-2 block">Riding Experience</label>
+                            <select id="ridingExperience" class="w-full bg-neutral-800 border border-neutral-700 rounded-xl px-4 py-3 text-white focus:border-red-500 focus:outline-none">
+                                <option value="Beginner">Beginner</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Expert">Expert</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="button" onclick="submitTestRide()" class="w-full bg-red-600 text-white px-10 py-4 rounded-xl font-black uppercase tracking-wider hover:bg-red-500 transition cursor-pointer shadow-2xl shadow-red-600/30">Confirm Test Ride Booking</button>
+                    <p class="text-gray-400 text-xs text-center mt-4">🎁 Free helmet included with every test ride!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-neutral-900 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-red-500 text-xs font-black uppercase tracking-widest bg-red-600/10 px-4 py-2 rounded-full border border-red-600/20">Why Velocity Motors</span>
+                <h2 class="text-4xl font-black uppercase tracking-tight mt-4">Ride with Confidence</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="reveal text-center p-8 rounded-3xl border border-neutral-800 bg-neutral-900/60 hover:border-red-600/50 hover:-translate-y-1 transition">
+                    <div class="text-5xl mb-4">🏆</div>
+                    <h3 class="text-xl font-black uppercase mb-2 text-white">Authorized Dealer</h3>
+                    <p class="text-gray-300">Certified dealership with genuine parts and warranty</p>
+                </div>
+                <div class="reveal text-center p-8 rounded-3xl border border-neutral-800 bg-neutral-900/60 hover:border-red-600/50 hover:-translate-y-1 transition" style="transition-delay:.1s">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h3 class="text-xl font-black uppercase mb-2 text-white">Best Prices</h3>
+                    <p class="text-gray-300">Competitive pricing with easy EMI options</p>
+                </div>
+                <div class="reveal text-center p-8 rounded-3xl border border-neutral-800 bg-neutral-900/60 hover:border-red-600/50 hover:-translate-y-1 transition" style="transition-delay:.2s">
+                    <div class="text-5xl mb-4">🔧</div>
+                    <h3 class="text-xl font-black uppercase mb-2 text-white">Expert Service</h3>
+                    <p class="text-gray-300">Factory-trained technicians for maintenance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+    <!-- Newsletter -->
+    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
+            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
+            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
+                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-neutral-950 border-t border-neutral-800 py-16 text-center">
+        <div class="text-2xl font-black italic text-red-600 mb-4">VELOCITY<span class="text-white">MOTORS</span></div>
+        <p class="text-neutral-500 text-sm mb-8">&copy; 2026 Velocity Motors. All rights reserved.</p>
+        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
+        
+        <div class="inline-block bg-neutral-900 border border-neutral-800 px-8 py-6 rounded-3xl text-sm text-neutral-300 shadow-sm max-w-xl">
+            🚀 <strong class="text-white font-bold">Love this showroom website template?</strong>
+            <br>Get your custom superbike website built by <strong class="text-red-500 font-bold">Umama Tech Group</strong>.
+            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold text-red-500 underline">support.umamatech@gmail.com</a>
+        </div>
+    </footer>
+
+    <script>
+        function calculateEMI() {
+            const price = parseFloat(document.getElementById('bikePrice').value) || 0;
+            const downPayment = parseFloat(document.getElementById('downPayment').value) || 0;
+            const rate = parseFloat(document.getElementById('interestRate').value) || 0;
+            const tenure = parseFloat(document.getElementById('tenure').value) || 0;
+            
+            const principal = price - downPayment;
+            const monthlyRate = rate / 12 / 100;
+            
+            if (principal > 0 && monthlyRate > 0 && tenure > 0) {
+                const emi = principal * monthlyRate * Math.pow(1 + monthlyRate, tenure) / (Math.pow(1 + monthlyRate, tenure) - 1);
+                document.getElementById('emiResult').innerText = '$' + Math.round(emi).toLocaleString();
+            }
+        }
+        
+        function submitTestRide() {
+            const name = document.getElementById('customerName').value;
+            const phone = document.getElementById('customerPhone').value;
+            const model = document.getElementById('bikeModel').value;
+            const date = document.getElementById('preferredDate').value;
+            
+            if (!name || !phone || !model || !date) {
+                showToast('Please fill in all required fields!');
+                return;
+            }
+            
+            showToast('🎉 Test ride booked successfully! Our team will call you within 24 hours to confirm.');
+        }
+        
+        function showToast(msg) { 
+            const t = document.getElementById('toast'); 
+            document.getElementById('toast-message').innerText = msg; 
+            t.style.display = 'block'; 
+            setTimeout(() => t.style.display = 'none', 5000); 
+        }
+        
+        // Initialize EMI on load
+        calculateEMI();
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
+        <span class="text-2xl">💬</span>
+    </a>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
+
+    <script>
+        function toggleTheme() {
+            const h = document.documentElement;
+            const on = h.classList.toggle('theme-dark');
+            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
+            const b = document.getElementById('themeToggle');
+            if (b) b.innerText = on ? '☀️' : '🌙';
+        }
+        (function(){
+            if (localStorage.getItem('uxTheme') === 'dark') {
+                document.documentElement.classList.add('theme-dark');
+                const b = document.getElementById('themeToggle');
+                if (b) b.innerText = '☀️';
+            }
+        })();
+        function handleNews(e) {
+            e.preventDefault();
+            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
+            document.getElementById('newsEmail').value = '';
+        }
+    </script>
+</body>
+</html>

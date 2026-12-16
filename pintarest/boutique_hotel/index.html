@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Azure Grand™ | Boutique Luxury Hotel - Book Your Stay</title>
+    <meta name="description" content="Five-star boutique hotel with panoramic views, award-winning spa, and gourmet dining. Check rates and book your stay.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+        .reveal.visible { opacity: 1; transform: none; }
+        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
+        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+        .floaty { animation: floaty 6s ease-in-out infinite; }
+        @keyframes pulse-glow { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+        .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    </style>
+<style id="ux-upgrade">
+
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
+#themeToggle{transition:transform .2s ease}
+#themeToggle:hover{transform:scale(1.12)}
+html.theme-dark{color-scheme:dark}
+html.theme-dark .mesh-gradient{background-image:none!important}
+html.theme-dark .bg-amber-100\/80{background-color:rgba(46,34,16,0.8)!important}
+html.theme-dark .bg-green-100\/80{background-color:rgba(18,48,32,0.8)!important}
+html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
+html.theme-dark .bg-stone-100\/60{background-color:rgba(22,33,58,0.6)!important}
+html.theme-dark .bg-stone-200{background-color:rgba(30,41,59,1)!important}
+html.theme-dark .bg-teal-100{background-color:rgba(14,42,51,1)!important}
+html.theme-dark .bg-teal-100\/80{background-color:rgba(14,42,51,0.8)!important}
+html.theme-dark .bg-teal-50{background-color:rgba(10,32,39,1)!important}
+html.theme-dark .bg-teal-50\/50{background-color:rgba(10,32,39,0.5)!important}
+html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
+html.theme-dark .bg-white\/60{background-color:rgba(16,26,48,0.6)!important}
+html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
+html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
+html.theme-dark .border-amber-200\/60{border-color:rgba(95,69,28,0.6)!important}
+html.theme-dark .border-green-200\/60{border-color:rgba(38,81,57,0.6)!important}
+html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
+html.theme-dark .border-stone-200{border-color:rgba(46,61,92,1)!important}
+html.theme-dark .border-stone-200\/60{border-color:rgba(46,61,92,0.6)!important}
+html.theme-dark .border-teal-100{border-color:rgba(20,66,77,1)!important}
+html.theme-dark .border-teal-200{border-color:rgba(27,86,99,1)!important}
+html.theme-dark .border-teal-200\/60{border-color:rgba(27,86,99,0.6)!important}
+html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .from-teal-50\/50{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .from-teal-50\/60{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
+html.theme-dark .hover\:bg-teal-50:hover{background-color:rgba(10,32,39,1)!important}
+html.theme-dark .hover\:text-teal-700:hover{color:#5eead4!important}
+html.theme-dark .text-amber-700{color:#fcd34d!important}
+html.theme-dark .text-amber-800{color:#fcd34d!important}
+html.theme-dark .text-green-700{color:#86efac!important}
+html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
+html.theme-dark .text-stone-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-stone-500{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-stone-600{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-stone-700{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-stone-800{color:rgba(226,232,240,1)!important}
+html.theme-dark .text-stone-900{color:rgba(241,245,249,1)!important}
+html.theme-dark .text-teal-600{color:#5eead4!important}
+html.theme-dark .text-teal-700{color:#5eead4!important}
+html.theme-dark .text-teal-800{color:#5eead4!important}
+html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .to-stone-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .to-white{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
+
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
+@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
+.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
+</style>
+</head>
+<body class="bg-stone-100/60 text-stone-800 antialiased overflow-x-hidden">
+    <div class="blob w-[500px] h-[500px] bg-teal-200 -top-40 -left-40"></div>
+    <div class="blob w-[450px] h-[450px] bg-amber-200/60 top-1/3 -right-52"></div>
+
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-teal-950 text-amber-300 px-6 py-4 rounded-2xl shadow-2xl border border-teal-800">
+        <span id="toast-message" class="text-sm font-medium">Booked!</span>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-xl border-b border-stone-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 cursor-pointer group" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+                <div class="bg-gradient-to-br from-teal-700 to-teal-900 text-amber-300 w-11 h-11 rounded-2xl flex items-center justify-center font-serif font-bold text-xl shadow-lg shadow-teal-700/30 group-hover:scale-105 transition">A</div>
+                <div>
+                    <span class="text-xl font-serif font-bold text-stone-900 block tracking-tight">The Azure Grand</span>
+                    <span class="text-[10px] uppercase tracking-widest text-teal-700 font-bold block">Boutique Hotel</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-stone-600">
+                <a href="#rooms" class="hover:text-teal-700 transition">Rooms</a>
+                <a href="#amenities" class="hover:text-teal-700 transition">Amenities</a>
+                <a href="#reviews" class="hover:text-teal-700 transition">Guest Reviews</a>
+                <a href="#book" class="hover:text-teal-700 transition">Book</a>
+            </nav>
+            <a href="#book" class="bg-gradient-to-r from-teal-700 to-teal-900 text-amber-300 px-6 py-3 rounded-2xl text-sm font-bold shadow-lg hover:opacity-95 hover:-translate-y-0.5 transition inline-block">Book Your Stay</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 pt-16 pb-24 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="bg-green-100/80 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200/60 shadow-sm">✓ 5-Star Rated</span>
+                <span class="bg-amber-100/80 text-amber-800 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-amber-200/60 shadow-sm">✓ Award-Winning Spa</span>
+                <span class="bg-teal-100/80 text-teal-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-teal-200/60 shadow-sm">✓ Panoramic Views</span>
+            </div>
+            <div class="inline-flex items-center space-x-2 bg-amber-100/80 text-amber-800 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider mb-6 border border-amber-200/60 shadow-sm pulse-glow">
+                <span class="w-2 h-2 rounded-full bg-amber-600 animate-pulse"></span>
+                <span>✨ Summer Escape: Up to 25% Off Suites</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-stone-900 leading-[1.12] tracking-tight">
+                Where the <span class="italic text-teal-700">horizon</span> meets luxury.
+            </h1>
+            <p class="text-stone-600 mt-6 text-lg leading-relaxed max-w-xl">A boutique sanctuary perched above the coast — 42 suites, a world-class spa, and sunsets that stop conversations.</p>
+            <div class="mt-8 flex flex-wrap gap-8 text-center">
+                <div><div class="text-3xl font-extrabold text-teal-700">42</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Luxury Suites</div></div>
+                <div><div class="text-3xl font-extrabold text-teal-700">4.9★</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Guest Rating</div></div>
+                <div><div class="text-3xl font-extrabold text-teal-700">#1</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Coastal Hotel</div></div>
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#book" class="bg-gradient-to-r from-teal-700 to-teal-900 text-amber-300 px-8 py-4 rounded-2xl font-bold shadow-2xl shadow-teal-700/30 hover:opacity-95 hover:-translate-y-0.5 transition text-center inline-flex items-center justify-center">Check Availability →</a>
+                <a href="#rooms" class="border-2 border-teal-200 bg-white/60 backdrop-blur text-teal-800 px-8 py-4 rounded-2xl font-bold hover:bg-teal-50 transition text-center">Explore Suites</a>
+            </div>
+            <p class="mt-4 text-xs text-stone-500 text-center">🏖️ Free cancellation up to 48 hours before check-in</p>
+        </div>
+        <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-tr from-teal-400/25 to-amber-400/25 rounded-[2.5rem] blur-3xl -z-10"></div>
+            <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white bg-white floaty">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Hotel" class="w-full object-cover h-[520px] kenburns">
+                <div class="absolute top-4 left-4 bg-teal-700 text-amber-300 text-xs font-bold px-3 py-1 rounded-full shadow-lg">FIVE-STAR</div>
+                <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-xl flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">From</span>
+                        <p class="text-sm font-bold text-stone-900">Ocean View Suite • $389/night</p>
+                    </div>
+                    <a href="#book" class="bg-teal-700 text-amber-300 px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-teal-800">Reserve</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms -->
+    <section id="rooms" class="py-28 bg-white border-t border-stone-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">Accommodations</span>
+                <h2 class="text-4xl font-serif font-bold text-stone-900 mt-4">Rooms & Suites</h2>
+                <p class="text-stone-500 mt-3 text-lg">Every room features hand-selected furnishings, premium linens, and sea-facing balconies.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal group bg-gradient-to-b from-teal-50/50 to-white rounded-3xl overflow-hidden border border-teal-100 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <span class="absolute top-4 left-4 bg-teal-700 text-amber-300 text-xs font-bold px-3 py-1 rounded-full shadow-lg">MOST BOOKED</span>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-teal-700 font-serif font-bold text-3xl">$289</span><span class="text-stone-400 text-sm"> /night</span>
+                        <h3 class="text-xl font-bold text-stone-900 mt-1">Deluxe King Room</h3>
+                        <p class="text-stone-500 text-sm mt-1">King bed • 380 sqft • Garden view • Rain shower</p>
+                        <button onclick="selectRoom('Deluxe King Room')" class="mt-5 w-full bg-teal-700 text-amber-300 py-3 rounded-2xl text-sm font-bold hover:bg-teal-800 transition cursor-pointer">Book This Room</button>
+                    </div>
+                </div>
+                <div class="reveal group bg-gradient-to-b from-teal-50/50 to-white rounded-3xl overflow-hidden border border-teal-100 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300" style="transition-delay:.1s">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Ocean Suite" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <span class="absolute top-4 left-4 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">SIGNATURE</span>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-teal-700 font-serif font-bold text-3xl">$489</span><span class="text-stone-400 text-sm"> /night</span>
+                        <h3 class="text-xl font-bold text-stone-900 mt-1">Ocean View Suite</h3>
+                        <p class="text-stone-500 text-sm mt-1">King + sofa bed • 620 sqft • Panoramic balcony</p>
+                        <button onclick="selectRoom('Ocean View Suite')" class="mt-5 w-full bg-teal-700 text-amber-300 py-3 rounded-2xl text-sm font-bold hover:bg-teal-800 transition cursor-pointer">Book This Room</button>
+                    </div>
+                </div>
+                <div class="reveal group bg-gradient-to-b from-teal-50/50 to-white rounded-3xl overflow-hidden border border-teal-100 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300" style="transition-delay:.2s">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Presidential" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <span class="absolute top-4 left-4 bg-teal-900 text-amber-300 text-xs font-bold px-3 py-1 rounded-full shadow-lg">LUXURY</span>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-teal-700 font-serif font-bold text-3xl">$890</span><span class="text-stone-400 text-sm"> /night</span>
+                        <h3 class="text-xl font-bold text-stone-900 mt-1">Azure Presidential Suite</h3>
+                        <p class="text-stone-500 text-sm mt-1">2 bedrooms • 1,100 sqft • Private plunge pool • Butler</p>
+                        <button onclick="selectRoom('Azure Presidential Suite')" class="mt-5 w-full bg-teal-700 text-amber-300 py-3 rounded-2xl text-sm font-bold hover:bg-teal-800 transition cursor-pointer">Book This Room</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="py-28 bg-gradient-to-b from-teal-50/60 to-white border-t border-stone-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-100 px-3.5 py-1.5 rounded-full border border-teal-200">Hotel Amenities</span>
+                <h2 class="text-4xl font-serif font-bold text-stone-900 mt-4">Indulge in Every Detail</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition"><div class="text-3xl mb-3">💆</div><p class="font-bold text-stone-900 text-sm">Azure Spa & Hammam</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.05s"><div class="text-3xl mb-3">🍽️</div><p class="font-bold text-stone-900 text-sm">Rooftop Fine Dining</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.1s"><div class="text-3xl mb-3">🏊</div><p class="font-bold text-stone-900 text-sm">Infinity Pool</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.15s"><div class="text-3xl mb-3">🧘</div><p class="font-bold text-stone-900 text-sm">Sunset Yoga Deck</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.2s"><div class="text-3xl mb-3">🚗</div><p class="font-bold text-stone-900 text-sm">Valet & EV Charging</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.25s"><div class="text-3xl mb-3">📶</div><p class="font-bold text-stone-900 text-sm">Fiber Wi-Fi Everywhere</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.3s"><div class="text-3xl mb-3">🐕</div><p class="font-bold text-stone-900 text-sm">Pet Friendly Suites</p></div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-stone-200 shadow-sm text-center hover:shadow-xl transition" style="transition-delay:.35s"><div class="text-3xl mb-3">🎟️</div><p class="font-bold text-stone-900 text-sm">Concierge Experiences</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-28 bg-white border-t border-stone-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">Guest Stories</span>
+                <h2 class="text-4xl font-serif font-bold text-stone-900 mt-4">What Guests Remember</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl transition">
+                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-stone-600 text-sm leading-relaxed">"The sunset from our suite's balcony was the highlight of our entire trip. Service was impeccable — truly five-star."</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-teal-200 font-bold flex items-center justify-center text-teal-700">HK</div>
+                        <div><h4 class="font-bold text-stone-900 text-sm">Hannah Kim</h4><p class="text-xs text-stone-400">Stayed 5 nights</p></div>
+                    </div>
+                </div>
+                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl transition" style="transition-delay:.1s">
+                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-stone-600 text-sm leading-relaxed">"The spa treatments are world-class and the rooftop restaurant is unforgettable. Already planning our anniversary return."</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-amber-200 font-bold flex items-center justify-center text-amber-700">RP</div>
+                        <div><h4 class="font-bold text-stone-900 text-sm">Robert & Priya</h4><p class="text-xs text-stone-400">Honeymooners</p></div>
+                    </div>
+                </div>
+                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl transition" style="transition-delay:.2s">
+                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-stone-600 text-sm leading-relaxed">"Best hotel I've ever stayed in — the attention to detail is insane. The butler service in the Presidential suite is pure luxury."</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-stone-200 font-bold flex items-center justify-center text-stone-700">JM</div>
+                        <div><h4 class="font-bold text-stone-900 text-sm">James Mitchell</h4><p class="text-xs text-stone-400">Business Traveler</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="book" class="py-28 bg-gradient-to-br from-teal-800 via-teal-900 to-stone-900 text-white relative overflow-hidden">
+        <div class="blob w-[500px] h-[500px] bg-teal-500/20 -top-40 -right-40"></div>
+        <div class="blob w-[400px] h-[400px] bg-amber-500/20 -bottom-40 -left-40"></div>
+        <div class="max-w-3xl mx-auto px-6 relative">
+            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl reveal">
+                <div class="text-center mb-8">
+                    <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-100 px-3.5 py-1.5 rounded-full border border-teal-200">Reservations</span>
+                    <h2 class="text-3xl font-serif font-bold text-stone-900 mt-4">Book Your Stay</h2>
+                    <p class="text-stone-500 text-sm mt-2">Best rate guaranteed — we confirm within 1 hour.</p>
+                </div>
+                <form id="stayForm" onsubmit="handleStay(event)" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="stName" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Full Name *</label>
+                            <input required type="text" id="stName" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label for="stEmail" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Email *</label>
+                            <input required type="email" id="stEmail" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div>
+                            <label for="stRoom" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Room Type *</label>
+                            <select id="stRoom" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none">
+                                <option value="">Select room</option>
+                                <option>Deluxe King Room — $289</option>
+                                <option>Ocean View Suite — $489</option>
+                                <option>Azure Presidential Suite — $890</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="stCheckin" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Check-in *</label>
+                            <input required type="date" id="stCheckin" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="stCheckout" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Check-out *</label>
+                            <input required type="date" id="stCheckout" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="stGuests" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Guests</label>
+                        <select id="stGuests" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-600 focus:outline-none">
+                            <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4+ Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-teal-700 to-teal-900 text-amber-300 py-4 rounded-2xl font-bold shadow-xl hover:opacity-95 transition cursor-pointer mt-2">Confirm Reservation</button>
+                    <p class="text-center text-xs text-stone-500 mt-4">🏨 Free cancellation up to 48 hours before arrival</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+    <!-- Newsletter -->
+    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
+            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
+            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
+                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-stone-200 py-20 text-center">
+        <div class="text-2xl font-serif font-bold text-teal-800 mb-4">The Azure Grand</div>
+        <p class="text-stone-600 text-sm">&copy; 2026 The Azure Grand Hotel. All rights reserved.</p>
+        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
+        <div class="mt-8 inline-block bg-teal-50 border border-teal-200 px-8 py-5 rounded-3xl text-sm text-teal-800 shadow-sm max-w-xl">
+            🚀 <strong class="text-stone-900 font-bold">Love this hotel template?</strong>
+            <br>Get your custom hospitality website built by <strong class="text-teal-700 font-bold">Umama Tech Group</strong>.
+            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline">support.umamatech@gmail.com</a>
+        </div>
+    </footer>
+
+    <script>
+        function selectRoom(room) {
+            document.getElementById('stRoom').value = room + (room === 'Deluxe King Room' ? ' — $289' : room === 'Ocean View Suite' ? ' — $489' : ' — $890');
+            document.getElementById('book').scrollIntoView({behavior:'smooth'});
+        }
+        function handleStay(e) {
+            e.preventDefault();
+            const name = document.getElementById('stName').value;
+            const email = document.getElementById('stEmail').value;
+            if (!name || !email) { showToast('Please fill in all required fields!'); return; }
+            showToast('🏨 Reservation request received! Our front desk will confirm within 1 hour.');
+            document.getElementById('stayForm').reset();
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 5000); }
+    </script>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
+        <span class="text-2xl">💬</span>
+    </a>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
+
+    <script>
+        function toggleTheme() {
+            const h = document.documentElement;
+            const on = h.classList.toggle('theme-dark');
+            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
+            const b = document.getElementById('themeToggle');
+            if (b) b.innerText = on ? '☀️' : '🌙';
+        }
+        (function(){
+            if (localStorage.getItem('uxTheme') === 'dark') {
+                document.documentElement.classList.add('theme-dark');
+                const b = document.getElementById('themeToggle');
+                if (b) b.innerText = '☀️';
+            }
+        })();
+        function handleNews(e) {
+            e.preventDefault();
+            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
+            document.getElementById('newsEmail').value = '';
+        }
+    </script>
+</body>
+</html>

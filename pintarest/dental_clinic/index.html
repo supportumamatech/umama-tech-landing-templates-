@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightSmile Dental™ | Family Dentist - Book Your Checkup</title>
+    <meta name="description" content="Modern family dentistry with painless treatments, digital X-rays, and evening appointments. Book your checkup today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-display { font-family: 'Sora', sans-serif; }
+        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+        .reveal.visible { opacity: 1; transform: none; }
+        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
+        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+        .floaty { animation: floaty 6s ease-in-out infinite; }
+        @keyframes pulse-glow { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+        .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    </style>
+<style id="ux-upgrade">
+
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
+#themeToggle{transition:transform .2s ease}
+#themeToggle:hover{transform:scale(1.12)}
+html.theme-dark{color-scheme:dark}
+html.theme-dark .mesh-gradient{background-image:none!important}
+html.theme-dark .bg-cyan-100{background-color:rgba(14,42,51,1)!important}
+html.theme-dark .bg-cyan-100\/80{background-color:rgba(14,42,51,0.8)!important}
+html.theme-dark .bg-cyan-50{background-color:rgba(10,32,39,1)!important}
+html.theme-dark .bg-cyan-50\/40{background-color:rgba(10,32,39,0.4)!important}
+html.theme-dark .bg-cyan-50\/50{background-color:rgba(10,32,39,0.5)!important}
+html.theme-dark .bg-green-100\/80{background-color:rgba(18,48,32,0.8)!important}
+html.theme-dark .bg-sky-100\/80{background-color:rgba(16,35,63,0.8)!important}
+html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
+html.theme-dark .bg-slate-900{background-color:rgba(22,32,58,1)!important}
+html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
+html.theme-dark .bg-white\/60{background-color:rgba(16,26,48,0.6)!important}
+html.theme-dark .bg-white\/85{background-color:rgba(16,26,48,0.85)!important}
+html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
+html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
+html.theme-dark .border-cyan-100{border-color:rgba(20,66,77,1)!important}
+html.theme-dark .border-cyan-100\/80{border-color:rgba(20,66,77,0.8)!important}
+html.theme-dark .border-cyan-200{border-color:rgba(27,86,99,1)!important}
+html.theme-dark .border-cyan-200\/60{border-color:rgba(27,86,99,0.6)!important}
+html.theme-dark .border-green-200\/60{border-color:rgba(38,81,57,0.6)!important}
+html.theme-dark .border-sky-200\/60{border-color:rgba(39,67,110,0.6)!important}
+html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
+html.theme-dark .border-slate-200\/60{border-color:rgba(46,61,92,0.6)!important}
+html.theme-dark .from-cyan-50\/60{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .hover\:bg-cyan-50:hover{background-color:rgba(10,32,39,1)!important}
+html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
+html.theme-dark .hover\:border-cyan-300:hover{border-color:rgba(35,107,124,1)!important}
+html.theme-dark .hover\:text-cyan-600:hover{color:#67e8f9!important}
+html.theme-dark .text-cyan-600{color:#67e8f9!important}
+html.theme-dark .text-cyan-700{color:#67e8f9!important}
+html.theme-dark .text-cyan-800{color:#67e8f9!important}
+html.theme-dark .text-green-700{color:#86efac!important}
+html.theme-dark .text-sky-700{color:#7dd3fc!important}
+html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-500{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-600{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-slate-700{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-slate-800{color:rgba(226,232,240,1)!important}
+html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
+html.theme-dark .text-teal-700{color:#5eead4!important}
+html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .to-white{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
+
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
+@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
+.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
+</style>
+</head>
+<body class="bg-cyan-50/40 text-slate-800 antialiased overflow-x-hidden">
+    <div class="blob w-[500px] h-[500px] bg-cyan-300 -top-40 -left-40"></div>
+    <div class="blob w-[450px] h-[450px] bg-sky-200/70 top-1/3 -right-52"></div>
+
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-cyan-300 px-6 py-4 rounded-2xl shadow-2xl border border-slate-800">
+        <span id="toast-message" class="text-sm font-medium">Booked!</span>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/85 backdrop-blur-xl border-b border-cyan-100/80 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 cursor-pointer group" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+                <div class="bg-gradient-to-br from-cyan-500 to-sky-600 text-white w-11 h-11 rounded-2xl flex items-center justify-center text-xl shadow-lg shadow-cyan-500/30 group-hover:scale-105 transition">🦷</div>
+                <div>
+                    <span class="text-xl font-display font-extrabold text-slate-900 block tracking-tight">BrightSmile</span>
+                    <span class="text-[10px] uppercase tracking-widest text-cyan-600 font-bold block">Family Dentistry</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#services" class="hover:text-cyan-600 transition">Services</a>
+                <a href="#team" class="hover:text-cyan-600 transition">Dentists</a>
+                <a href="#reviews" class="hover:text-cyan-600 transition">Reviews</a>
+                <a href="#book" class="hover:text-cyan-600 transition">Book</a>
+            </nav>
+            <a href="#book" class="bg-gradient-to-r from-cyan-500 to-sky-600 text-white px-6 py-3 rounded-2xl text-sm font-bold shadow-lg shadow-cyan-500/30 hover:opacity-95 hover:-translate-y-0.5 transition inline-block">Book Checkup</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 pt-16 pb-24 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="bg-green-100/80 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200/60 shadow-sm">✓ Same-Day Appointments</span>
+                <span class="bg-cyan-100/80 text-cyan-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-cyan-200/60 shadow-sm">✓ Painless Techniques</span>
+                <span class="bg-sky-100/80 text-sky-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-sky-200/60 shadow-sm">✓ Evening Hours</span>
+            </div>
+            <div class="inline-flex items-center space-x-2 bg-cyan-100/80 text-cyan-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider mb-6 border border-cyan-200/60 shadow-sm pulse-glow">
+                <span class="w-2 h-2 rounded-full bg-cyan-500 animate-pulse"></span>
+                <span>🔥 New Patients: Free Exam & X-Rays ($150 Value)</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-display font-extrabold text-slate-900 leading-[1.12] tracking-tight">
+                Smiles that <span class="bg-gradient-to-r from-cyan-500 to-sky-600 bg-clip-text text-transparent">shine</span> with confidence.
+            </h1>
+            <p class="text-slate-600 mt-6 text-lg leading-relaxed max-w-xl">Modern dentistry without the drills-and-dread. Digital X-rays, sedation options, and a team that genuinely cares.</p>
+            <div class="mt-8 flex flex-wrap gap-8 text-center">
+                <div><div class="text-3xl font-extrabold text-cyan-600">12K+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Smiles Created</div></div>
+                <div><div class="text-3xl font-extrabold text-cyan-600">15+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Years of Care</div></div>
+                <div><div class="text-3xl font-extrabold text-cyan-600">4.9★</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Patient Rating</div></div>
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#book" class="bg-gradient-to-r from-cyan-500 to-sky-600 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl shadow-cyan-500/30 hover:opacity-95 hover:-translate-y-0.5 transition text-center inline-flex items-center justify-center">Book Free Checkup →</a>
+                <a href="#services" class="border-2 border-cyan-200 bg-white/60 backdrop-blur text-cyan-800 px-8 py-4 rounded-2xl font-bold hover:bg-cyan-50 transition text-center">Our Services</a>
+            </div>
+            <p class="mt-4 text-xs text-slate-500 text-center">🦷 Most insurance accepted — we handle the paperwork</p>
+        </div>
+        <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-tr from-cyan-400/25 to-sky-400/25 rounded-[2.5rem] blur-3xl -z-10"></div>
+            <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white bg-white floaty">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80" alt="Dental Care" class="w-full object-cover h-[520px] kenburns">
+                <div class="absolute top-4 left-4 bg-cyan-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">STATE-OF-THE-ART</div>
+                <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-xl flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-cyan-600">Available Now</span>
+                        <p class="text-sm font-bold text-slate-900">Dr. Amara Chen — Cosmetic Dentistry</p>
+                        <p class="text-cyan-600 text-xs">Next opening: Today 4:30 PM</p>
+                    </div>
+                    <a href="#book" class="bg-cyan-500 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-cyan-600">Book</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-28 bg-white border-t border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-200">Our Services</span>
+                <h2 class="text-4xl font-display font-extrabold text-slate-900 mt-4">Complete Dental Care</h2>
+                <p class="text-slate-500 mt-3 text-lg">From routine cleanings to full smile makeovers — all under one roof.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-cyan-300 transition duration-300">
+                    <div class="text-4xl mb-4">✨</div>
+                    <h3 class="text-xl font-bold text-slate-900">Cosmetic Dentistry</h3>
+                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Veneers, bonding, and professional whitening for a camera-ready smile.</p>
+                    <p class="text-cyan-600 font-bold mt-4 text-sm">From $299</p>
+                </div>
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-cyan-300 transition duration-300" style="transition-delay:.1s">
+                    <div class="text-4xl mb-4">🦷</div>
+                    <h3 class="text-xl font-bold text-slate-900">Preventive Care</h3>
+                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Digital checkups, cleanings, sealants, and fluoride for lifelong oral health.</p>
+                    <p class="text-cyan-600 font-bold mt-4 text-sm">From $89</p>
+                </div>
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-cyan-300 transition duration-300" style="transition-delay:.2s">
+                    <div class="text-4xl mb-4">😴</div>
+                    <h3 class="text-xl font-bold text-slate-900">Sedation Dentistry</h3>
+                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Nitrous oxide and oral sedation for anxious patients — sleep through treatment.</p>
+                    <p class="text-cyan-600 font-bold mt-4 text-sm">Available on request</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dentists -->
+    <section id="team" class="py-28 bg-gradient-to-b from-cyan-50/60 to-white border-t border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest bg-cyan-100 px-3.5 py-1.5 rounded-full border border-cyan-200">Our Dentists</span>
+                <h2 class="text-4xl font-display font-extrabold text-slate-900 mt-4">Meet Your Care Team</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 text-center">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-cyan-400 to-sky-500 flex items-center justify-center text-3xl mb-4 shadow-lg">👩‍⚕️</div>
+                    <h3 class="text-lg font-bold text-slate-900">Dr. Amara Chen</h3>
+                    <p class="text-cyan-600 text-sm font-semibold">Cosmetic Dentistry</p>
+                    <p class="text-slate-500 text-xs mt-2">DDS, UCLA • 14 yrs • 3,000+ smile makeovers</p>
+                </div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 text-center" style="transition-delay:.1s">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-sky-400 to-cyan-500 flex items-center justify-center text-3xl mb-4 shadow-lg">👨‍⚕️</div>
+                    <h3 class="text-lg font-bold text-slate-900">Dr. Marcus Webb</h3>
+                    <p class="text-cyan-600 text-sm font-semibold">Restorative & Implants</p>
+                    <p class="text-slate-500 text-xs mt-2">DMD, Penn • 11 yrs • Implantology certified</p>
+                </div>
+                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 text-center" style="transition-delay:.2s">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center text-3xl mb-4 shadow-lg">👩‍⚕️</div>
+                    <h3 class="text-lg font-bold text-slate-900">Dr. Priya Nair</h3>
+                    <p class="text-cyan-600 text-sm font-semibold">Pediatric Dentistry</p>
+                    <p class="text-slate-500 text-xs mt-2">DDS, Columbia • 9 yrs • Gentle kids' care specialist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-28 bg-white border-t border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto reveal">
+                <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-200">Patient Stories</span>
+                <h2 class="text-4xl font-display font-extrabold text-slate-900 mt-4">Trusted by Families</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-xl transition">
+                    <div class="text-cyan-500 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"I used to dread the dentist — now I actually look forward to checkups. Dr. Chen is incredible with anxious patients."</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-cyan-200 font-bold flex items-center justify-center text-cyan-700">LW</div>
+                        <div><h4 class="font-bold text-slate-900 text-sm">Laura Wilson</h4><p class="text-xs text-slate-400">Patient of 5 yrs</p></div>
+                    </div>
+                </div>
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-xl transition" style="transition-delay:.1s">
+                    <div class="text-cyan-500 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"My veneers look so natural even my dentist couldn't tell. The whole process was painless and transparent."</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-sky-200 font-bold flex items-center justify-center text-sky-700">DO</div>
+                        <div><h4 class="font-bold text-slate-900 text-sm">David Ortiz</h4><p class="text-xs text-slate-400">Smile Makeover</p></div>
+                    </div>
+                </div>
+                <div class="reveal bg-cyan-50/50 p-8 rounded-3xl border border-cyan-100 hover:shadow-xl transition" style="transition-delay:.2s">
+                    <div class="text-cyan-500 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"Dr. Nair turned my daughter's fear into excitement. She asks for appointments now!"</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-teal-200 font-bold flex items-center justify-center text-teal-700">SK</div>
+                        <div><h4 class="font-bold text-slate-900 text-sm">Sarah Kim</h4><p class="text-xs text-slate-400">Mom of 2</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="book" class="py-28 bg-gradient-to-br from-cyan-600 via-sky-700 to-blue-800 text-white relative overflow-hidden">
+        <div class="blob w-[500px] h-[500px] bg-cyan-400/30 -top-40 -right-40"></div>
+        <div class="blob w-[400px] h-[400px] bg-sky-400/30 -bottom-40 -left-40"></div>
+        <div class="max-w-3xl mx-auto px-6 relative">
+            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl reveal">
+                <div class="text-center mb-8">
+                    <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest bg-cyan-100 px-3.5 py-1.5 rounded-full border border-cyan-200">Book Now</span>
+                    <h2 class="text-3xl font-display font-extrabold text-slate-900 mt-4">Schedule Your Visit</h2>
+                    <p class="text-slate-500 text-sm mt-2">Same-day appointments often available — we confirm within 1 hour.</p>
+                </div>
+                <form id="apptForm" onsubmit="handleAppt(event)" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="ptName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                            <input required type="text" id="ptName" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-cyan-500 focus:outline-none" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label for="ptPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone *</label>
+                            <input required type="tel" id="ptPhone" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-cyan-500 focus:outline-none" placeholder="+1 (555) 000-0000">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="ptService" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service *</label>
+                            <select id="ptService" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-cyan-500 focus:outline-none">
+                                <option value="">Select service</option>
+                                <option>Checkup & Cleaning</option><option>Teeth Whitening</option><option>Veneers / Bonding</option><option>Dental Implants</option><option>Emergency Visit</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="ptDate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Date *</label>
+                            <input required type="date" id="ptDate" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-cyan-500 focus:outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="ptInsurance" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Insurance Provider</label>
+                        <input type="text" id="ptInsurance" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-cyan-500 focus:outline-none" placeholder="e.g. Delta Dental, Cigna...">
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-sky-600 text-white py-4 rounded-2xl font-bold shadow-xl shadow-cyan-500/30 hover:opacity-95 transition cursor-pointer mt-2">Confirm Appointment</button>
+                    <p class="text-center text-xs text-slate-500 mt-4">🦷 Free exam & X-rays for new patients</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+    <!-- Newsletter -->
+    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
+            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
+            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
+                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-slate-200 py-20 text-center">
+        <div class="text-2xl font-display font-extrabold text-cyan-700 mb-4">BrightSmile Dental</div>
+        <p class="text-slate-600 text-sm">&copy; 2026 BrightSmile Family Dentistry. All rights reserved.</p>
+        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
+        <div class="mt-8 inline-block bg-cyan-50 border border-cyan-200 px-8 py-5 rounded-3xl text-sm text-cyan-800 shadow-sm max-w-xl">
+            🚀 <strong class="text-slate-900 font-bold">Love this dental template?</strong>
+            <br>Get your custom dental website built by <strong class="text-cyan-600 font-bold">Umama Tech Group</strong>.
+            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline">support.umamatech@gmail.com</a>
+        </div>
+    </footer>
+
+    <script>
+        function handleAppt(e) {
+            e.preventDefault();
+            const name = document.getElementById('ptName').value;
+            const phone = document.getElementById('ptPhone').value;
+            if (!name || !phone) { showToast('Please fill in all required fields!'); return; }
+            showToast('🎉 Appointment requested! We will call you within 1 hour to confirm.');
+            document.getElementById('apptForm').reset();
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 5000); }
+    </script>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
+        <span class="text-2xl">💬</span>
+    </a>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
+
+    <script>
+        function toggleTheme() {
+            const h = document.documentElement;
+            const on = h.classList.toggle('theme-dark');
+            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
+            const b = document.getElementById('themeToggle');
+            if (b) b.innerText = on ? '☀️' : '🌙';
+        }
+        (function(){
+            if (localStorage.getItem('uxTheme') === 'dark') {
+                document.documentElement.classList.add('theme-dark');
+                const b = document.getElementById('themeToggle');
+                if (b) b.innerText = '☀️';
+            }
+        })();
+        function handleNews(e) {
+            e.preventDefault();
+            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
+            document.getElementById('newsEmail').value = '';
+        }
+    </script>
+</body>
+</html>
