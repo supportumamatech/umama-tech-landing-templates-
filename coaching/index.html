@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevateGrowth™ | Elite Business Coaching - Book Free Discovery Call</title>
+    <meta name="description" content="Proven business coaching and mentorship programs. Scale your business with elite guidance. Book your free 30-minute discovery call today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+        .reveal.visible { opacity: 1; transform: none; }
+        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
+        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+        .floaty { animation: floaty 6s ease-in-out infinite; }
+        @keyframes pulse-glow { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+        .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+    </style>
+<style id="ux-upgrade">
+
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
+#themeToggle{transition:transform .2s ease}
+#themeToggle:hover{transform:scale(1.12)}
+html.theme-dark{color-scheme:dark}
+html.theme-dark .mesh-gradient{background-image:none!important}
+html.theme-dark .bg-blue-100{background-color:rgba(16,35,63,1)!important}
+html.theme-dark .bg-green-100{background-color:rgba(18,48,32,1)!important}
+html.theme-dark .bg-indigo-100{background-color:rgba(22,32,74,1)!important}
+html.theme-dark .bg-indigo-50{background-color:rgba(16,26,56,1)!important}
+html.theme-dark .bg-indigo-50\/30{background-color:rgba(16,26,56,0.3)!important}
+html.theme-dark .bg-indigo-50\/50{background-color:rgba(16,26,56,0.5)!important}
+html.theme-dark .bg-purple-100{background-color:rgba(39,26,68,1)!important}
+html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
+html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
+html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
+html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
+html.theme-dark .border-blue-200{border-color:rgba(39,67,110,1)!important}
+html.theme-dark .border-green-200{border-color:rgba(38,81,57,1)!important}
+html.theme-dark .border-indigo-100{border-color:rgba(35,48,94,1)!important}
+html.theme-dark .border-indigo-200{border-color:rgba(46,63,125,1)!important}
+html.theme-dark .border-purple-200{border-color:rgba(64,46,121,1)!important}
+html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
+html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .hover\:bg-indigo-50:hover{background-color:rgba(16,26,56,1)!important}
+html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
+html.theme-dark .hover\:border-indigo-200:hover{border-color:rgba(46,63,125,1)!important}
+html.theme-dark .hover\:border-indigo-300:hover{border-color:rgba(58,80,160,1)!important}
+html.theme-dark .hover\:text-indigo-600:hover{color:#a5b4fc!important}
+html.theme-dark .text-blue-700{color:#93c5fd!important}
+html.theme-dark .text-green-700{color:#86efac!important}
+html.theme-dark .text-indigo-600{color:#a5b4fc!important}
+html.theme-dark .text-indigo-700{color:#a5b4fc!important}
+html.theme-dark .text-indigo-800{color:#a5b4fc!important}
+html.theme-dark .text-purple-700{color:#c4b5fd!important}
+html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-500{color:rgba(148,163,184,1)!important}
+html.theme-dark .text-slate-600{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-slate-700{color:rgba(203,213,225,1)!important}
+html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
+html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
+html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
+
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
+@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
+.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
+</style>
+</head>
+<body class="bg-indigo-50/30 text-slate-900 antialiased overflow-x-hidden">
+    <div class="blob w-[500px] h-[500px] bg-indigo-300 -top-40 -left-40"></div>
+    <div class="blob w-[450px] h-[450px] bg-purple-300 top-1/3 -right-52"></div>
+
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-indigo-600 text-white px-6 py-4 rounded-2xl shadow-2xl">
+        <span id="toast-message" class="text-sm font-medium">Booked!</span>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-indigo-100 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-indigo-600 cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">⚡ ElevateGrowth</div>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold text-slate-600">
+                <a href="#programs" class="hover:text-indigo-600 transition">Programs</a>
+                <a href="#results" class="hover:text-indigo-600 transition">Results</a>
+                <a href="#testimonials" class="hover:text-indigo-600 transition">Testimonials</a>
+                <a href="#book" class="hover:text-indigo-600 transition">Book Call</a>
+            </nav>
+            <a href="#book" class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-indigo-600/20 hover:bg-indigo-700 transition">Book Free Call</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+            <!-- Trust Badges -->
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="bg-green-100 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200 shadow-sm">✓ 500+ Clients Coached</span>
+                <span class="bg-blue-100 text-blue-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-blue-200 shadow-sm">✓ $50M+ Revenue Generated</span>
+                <span class="bg-purple-100 text-purple-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-purple-200 shadow-sm">✓ 10+ Years Experience</span>
+            </div>
+            <span class="bg-indigo-100 text-indigo-700 text-xs font-extrabold px-3.5 py-1.5 rounded-full uppercase tracking-wider border border-indigo-200 pulse-glow">🔥 Limited Time: Free Strategy Session</span>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mt-6 leading-tight">Unlock Your Potential with <span class="text-indigo-600">Elite Mentorship</span>.</h1>
+            <p class="text-slate-600 mt-6 text-lg leading-relaxed">Proven frameworks and 1-on-1 strategic guidance to scale your business, multiply your revenue, and reclaim your time.</p>
+            
+            <!-- Stats Counter -->
+            <div class="mt-8 flex flex-wrap gap-8 text-center">
+                <div><div class="text-3xl font-extrabold text-indigo-600">500+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Clients Coached</div></div>
+                <div><div class="text-3xl font-extrabold text-indigo-600">95%</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Success Rate</div></div>
+                <div><div class="text-3xl font-extrabold text-indigo-600">$50M+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Revenue Generated</div></div>
+            </div>
+            
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#book" class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-bold shadow-2xl hover:bg-indigo-700 transition inline-block text-center">Book Free Discovery Call</a>
+                <a href="#programs" class="border-2 border-indigo-200 bg-white text-indigo-700 px-8 py-4 rounded-xl font-bold hover:bg-indigo-50 transition inline-block text-center">View Programs</a>
+            </div>
+            <p class="mt-4 text-xs text-slate-500 text-center">🎁 Free 30-minute strategy session ($500 value)</p>
+        </div>
+        <div class="relative">
+            <div class="absolute -inset-4 bg-gradient-to-tr from-indigo-500/20 to-purple-500/20 rounded-[2.5rem] blur-3xl -z-10"></div>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="Coach" class="rounded-[2.5rem] shadow-2xl w-full object-cover h-[480px] border-4 border-white floaty kenburns">
+            <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-white/40 shadow-xl">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Available Now</span>
+                        <p class="text-sm font-bold text-slate-900">Elite 1-on-1 Coaching</p>
+                        <p class="text-indigo-600 text-xs">Limited spots remaining</p>
+                    </div>
+                    <a href="#book" class="bg-indigo-600 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-indigo-700">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-28 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-200">Our Programs</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 tracking-tight mt-4">Coaching Programs</h2>
+                <p class="text-slate-500 mt-3 text-lg">Choose the program that fits your goals</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-indigo-50/50 p-8 rounded-3xl border border-indigo-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-indigo-300 transition duration-300 relative">
+                    <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">POPULAR</div>
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold text-slate-900">Discovery Session</h3>
+                    <p class="text-slate-600 text-sm mt-2">Free 30-minute strategy call to identify growth opportunities.</p>
+                    <p class="text-indigo-600 font-bold mt-4 text-2xl">FREE</p>
+                    <a href="#book" class="block mt-4 bg-indigo-600 text-white text-center py-3 rounded-xl text-sm font-bold hover:bg-indigo-700 transition">Book Now</a>
+                </div>
+                <div class="reveal bg-indigo-50/50 p-8 rounded-3xl border border-indigo-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-indigo-300 transition duration-300 relative">
+                    <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">BEST VALUE</div>
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-slate-900">Growth Accelerator</h3>
+                    <p class="text-slate-600 text-sm mt-2">12-week intensive program with weekly 1-on-1 sessions.</p>
+                    <p class="text-indigo-600 font-bold mt-4 text-2xl">$2,997</p>
+                    <a href="#book" class="block mt-4 bg-indigo-600 text-white text-center py-3 rounded-xl text-sm font-bold hover:bg-indigo-700 transition">Enroll Now</a>
+                </div>
+                <div class="reveal bg-indigo-50/50 p-8 rounded-3xl border border-indigo-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-indigo-300 transition duration-300 relative">
+                    <div class="absolute top-4 left-4 bg-purple-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">PREMIUM</div>
+                    <div class="text-4xl mb-4">👑</div>
+                    <h3 class="text-xl font-bold text-slate-900">Elite Mastermind</h3>
+                    <p class="text-slate-600 text-sm mt-2">6-month program with unlimited access and group coaching.</p>
+                    <p class="text-indigo-600 font-bold mt-4 text-2xl">$9,997</p>
+                    <a href="#book" class="block mt-4 bg-indigo-600 text-white text-center py-3 rounded-xl text-sm font-bold hover:bg-indigo-700 transition">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-28 bg-indigo-50/30 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-200">Success Stories</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 tracking-tight mt-4">Real Results</h2>
+                <p class="text-slate-500 mt-3 text-lg">See what our clients have achieved</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-center hover:shadow-xl hover:-translate-y-1 transition">
+                    <div class="text-5xl font-extrabold text-indigo-600 mb-2">300%</div>
+                    <p class="text-slate-600 text-sm">Revenue increase in 6 months</p>
+                </div>
+                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-center hover:shadow-xl hover:-translate-y-1 transition">
+                    <div class="text-5xl font-extrabold text-indigo-600 mb-2">50+</div>
+                    <p class="text-slate-600 text-sm">Team members hired</p>
+                </div>
+                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-center hover:shadow-xl hover:-translate-y-1 transition">
+                    <div class="text-5xl font-extrabold text-indigo-600 mb-2">10x</div>
+                    <p class="text-slate-600 text-sm">Productivity improvement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-28 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-200">Client Love</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 tracking-tight mt-4">What Our Clients Say</h2>
+                <p class="text-slate-500 mt-3 text-lg">Real testimonials from successful entrepreneurs</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="reveal bg-indigo-50 p-8 rounded-3xl border border-indigo-100 hover:shadow-xl hover:border-indigo-200 transition">
+                    <div class="text-indigo-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"The coaching program completely transformed my business. Revenue tripled in just 6 months. Best investment I ever made!"</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-indigo-200 font-bold flex items-center justify-center text-indigo-700">JR</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">James Rodriguez</h4>
+                            <p class="text-xs text-slate-400">CEO, Tech Startup</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal bg-indigo-50 p-8 rounded-3xl border border-indigo-100 hover:shadow-xl hover:border-indigo-200 transition">
+                    <div class="text-indigo-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"From struggling freelancer to running a 6-figure agency. The frameworks are practical and actually work!"</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-purple-200 font-bold flex items-center justify-center text-purple-700">SK</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Sarah Kim</h4>
+                            <p class="text-xs text-slate-400">Founder, Creative Agency</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal bg-indigo-50 p-8 rounded-3xl border border-indigo-100 hover:shadow-xl hover:border-indigo-200 transition">
+                    <div class="text-indigo-600 font-bold mb-4">★★★★★</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">"The accountability and strategic guidance helped me scale from $50K to $500K in annual revenue. Highly recommend!"</p>
+                    <div class="mt-6 flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-green-200 font-bold flex items-center justify-center text-green-700">MP</div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">Michael Park</h4>
+                            <p class="text-xs text-slate-400">Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Section -->
+    <section id="book" class="py-28 bg-indigo-600 text-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="text-indigo-600 font-bold text-xs uppercase tracking-widest bg-indigo-100 px-3.5 py-1.5 rounded-full border border-indigo-200">Book Now</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 mt-4">Schedule Your Free Discovery Call</h2>
+                    <p class="text-slate-500 text-sm mt-2">Fill in your details and we'll confirm within 2 hours</p>
+                </div>
+                <form id="bookingForm" onsubmit="handleBooking(event)" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                            <input required type="text" id="name" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email *</label>
+                            <input required type="email" id="email" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number *</label>
+                            <input required type="tel" id="phone" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none" placeholder="+1 (555) 000-0000">
+                        </div>
+                        <div>
+                            <label for="program" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Interested In *</label>
+                            <select id="program" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none">
+                                <option value="">Select program</option>
+                                <option>Discovery Session (Free)</option>
+                                <option>Growth Accelerator ($2,997)</option>
+                                <option>Elite Mastermind ($9,997)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="goals" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Goals</label>
+                        <textarea id="goals" rows="3" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none" placeholder="What do you want to achieve?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 text-white py-4 rounded-2xl font-bold shadow-lg hover:bg-indigo-700 transition cursor-pointer mt-2">Schedule Free Call</button>
+                    <p class="text-center text-xs text-slate-500 mt-4">🎁 No obligation, completely free strategy session</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    
+    <!-- Newsletter -->
+    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
+            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
+            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
+                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-slate-200 py-20 text-center">
+        <div class="text-2xl font-extrabold text-indigo-600 mb-4">⚡ ElevateGrowth</div>
+        <p class="text-slate-600 text-sm">&copy; 2026 ElevateGrowth Mentorship. All rights reserved.</p>
+        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
+        <div class="mt-8 inline-block bg-indigo-50 border border-indigo-200 px-8 py-5 rounded-3xl text-sm text-indigo-800 shadow-sm max-w-xl">
+            🚀 <strong class="text-slate-900 font-bold">Love this coaching website template?</strong>
+            <br>Get your custom coaching website built by <strong class="text-indigo-600 font-bold">Umama Tech Group</strong>.
+            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline">support.umamatech@gmail.com</a>
+        </div>
+    </footer>
+
+    <script>
+        function handleBooking(e) { 
+            e.preventDefault(); 
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const program = document.getElementById('program').value;
+            
+            if (!name || !email || !phone || !program) {
+                showToast('Please fill in all required fields!');
+                return;
+            }
+            
+            showToast('🎉 Discovery call booked successfully! We will email you the calendar link within 2 hours.'); 
+            document.getElementById('bookingForm').reset(); 
+        }
+        function bookCall() { showToast('Discovery call request received! We will email you the calendar link.'); }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 5000); }
+    </script>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
+        <span class="text-2xl">💬</span>
+    </a>
+    <!-- Theme Toggle -->
+    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
+
+    <script>
+        function toggleTheme() {
+            const h = document.documentElement;
+            const on = h.classList.toggle('theme-dark');
+            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
+            const b = document.getElementById('themeToggle');
+            if (b) b.innerText = on ? '☀️' : '🌙';
+        }
+        (function(){
+            if (localStorage.getItem('uxTheme') === 'dark') {
+                document.documentElement.classList.add('theme-dark');
+                const b = document.getElementById('themeToggle');
+                if (b) b.innerText = '☀️';
+            }
+        })();
+        function handleNews(e) {
+            e.preventDefault();
+            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
+            document.getElementById('newsEmail').value = '';
+        }
+    </script>
+</body>
+</html>
