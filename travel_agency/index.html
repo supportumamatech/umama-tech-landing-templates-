@@ -3,371 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wanderlust™ | Luxury Travel & Tour Packages</title>
-    <meta name="description" content="Curated luxury travel packages to 100+ destinations. All-inclusive tours, expert guides, and 24/7 support. Book your dream vacation today.">
+    <title>Umama Travels | Luxury Tours & Unforgettable Destinations</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;850&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .font-serif { font-family: 'Playfair Display', serif; }
-        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
-        .reveal.visible { opacity: 1; transform: none; }
-        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .35; pointer-events: none; }
-        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-        .floaty { animation: floaty 6s ease-in-out infinite; }
+        .font-outfit { font-family: 'Outfit', sans-serif; }
     </style>
-<style id="ux-upgrade">
-
-@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
-#themeToggle{transition:transform .2s ease}
-#themeToggle:hover{transform:scale(1.12)}
-html.theme-dark{color-scheme:dark}
-html.theme-dark .mesh-gradient{background-image:none!important}
-html.theme-dark .bg-sky-100{background-color:rgba(16,35,63,1)!important}
-html.theme-dark .bg-sky-50{background-color:rgba(13,27,51,1)!important}
-html.theme-dark .bg-sky-50\/30{background-color:rgba(13,27,51,0.3)!important}
-html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
-html.theme-dark .bg-slate-900{background-color:rgba(22,32,58,1)!important}
-html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
-html.theme-dark .bg-white\/85{background-color:rgba(16,26,48,0.85)!important}
-html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
-html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
-html.theme-dark .border-sky-100{border-color:rgba(29,51,88,1)!important}
-html.theme-dark .border-sky-100\/60{border-color:rgba(29,51,88,0.6)!important}
-html.theme-dark .border-sky-100\/80{border-color:rgba(29,51,88,0.8)!important}
-html.theme-dark .border-sky-200{border-color:rgba(39,67,110,1)!important}
-html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
-html.theme-dark .border-slate-200\/60{border-color:rgba(46,61,92,0.6)!important}
-html.theme-dark .from-sky-50\/60{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-slate-950\/70{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .hover\:text-sky-600:hover{color:#7dd3fc!important}
-html.theme-dark .text-blue-700{color:#93c5fd!important}
-html.theme-dark .text-indigo-700{color:#a5b4fc!important}
-html.theme-dark .text-sky-600{color:#7dd3fc!important}
-html.theme-dark .text-sky-700{color:#7dd3fc!important}
-html.theme-dark .text-sky-800{color:#7dd3fc!important}
-html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-500{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-600{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-700{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-800{color:rgba(226,232,240,1)!important}
-html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
-html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-slate-950\/80{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-white{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-slate-950\/50{background-color:#0d1526!important;background-image:none!important}
-
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
-.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
-@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
-.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
-</style>
 </head>
-<body class="bg-sky-50/30 text-slate-800 antialiased overflow-x-hidden">
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-sky-600 selection:text-white">
 
-    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-sky-300 px-6 py-4 rounded-2xl shadow-2xl border border-slate-800">
-        <span id="toast-message" class="text-sm font-medium">Booked!</span>
+    <!-- Toast -->
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-white px-6 py-4 rounded-2xl shadow-2xl border border-slate-800 flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-full bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold">✓</div>
+        <span id="toast-message" class="text-sm font-semibold">Tour booking inquiry received!</span>
     </div>
 
-    <!-- Header -->
-    <header class="bg-white/85 backdrop-blur-xl border-b border-sky-100/80 sticky top-0 z-40">
+    <!-- WhatsApp Sticky -->
+    <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white font-bold px-5 py-3.5 rounded-full shadow-2xl flex items-center space-x-2.5 transition-all transform hover:scale-105 border border-green-400">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span class="text-sm font-bold">Order on WhatsApp</span>
+    </a>
+
+    <!-- Navbar -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-3 cursor-pointer group" onclick="window.scrollTo({top:0, behavior:'smooth'})">
-                <div class="bg-gradient-to-br from-sky-500 to-blue-600 text-white w-11 h-11 rounded-2xl flex items-center justify-center text-xl shadow-lg shadow-sky-500/30 group-hover:scale-105 transition">✈️</div>
-                <div>
-                    <span class="text-xl font-extrabold text-slate-900 block tracking-tight">Wanderlust</span>
-                    <span class="text-[10px] uppercase tracking-widest text-sky-600 font-bold block">Luxury Travel Co.</span>
-                </div>
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <div class="bg-sky-600 text-white w-10 h-10 rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-sky-600/30">UT</div>
+                <span class="text-xl font-outfit font-extrabold text-slate-900">Umama Travels</span>
             </div>
             <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#destinations" class="hover:text-sky-600 transition">Destinations</a>
                 <a href="#packages" class="hover:text-sky-600 transition">Packages</a>
-                <a href="#why-us" class="hover:text-sky-600 transition">Why Us</a>
-                <a href="#testimonials" class="hover:text-sky-600 transition">Reviews</a>
-                <a href="#contact" class="hover:text-sky-600 transition">Contact</a>
+                <a href="#why" class="hover:text-sky-600 transition">Why Us</a>
             </nav>
-            <a href="#packages" class="bg-gradient-to-r from-sky-500 to-blue-600 text-white px-6 py-3 rounded-2xl text-sm font-bold shadow-lg shadow-sky-500/30 hover:opacity-95 hover:-translate-y-0.5 transition inline-block">Book a Tour</a>
+            <button type="button" onclick="openModal('tourModal')" class="bg-sky-600 text-white px-6 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-sky-600/25 hover:bg-sky-700 transition cursor-pointer">Plan Your Trip</button>
         </div>
     </header>
 
     <!-- Hero -->
-    <section class="relative min-h-[90vh] flex items-center justify-center text-center px-6 bg-[url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center bg-zoom">
-        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/50 to-slate-950/80"></div>
-        <div class="blob w-96 h-96 bg-sky-500/40 top-10 left-10"></div>
-        <div class="blob w-80 h-80 bg-blue-600/40 bottom-10 right-10"></div>
-        <div class="relative max-w-4xl mx-auto text-white py-20">
-            <!-- Trust Badges -->
-            <div class="flex flex-wrap justify-center gap-3 mb-6">
-                <span class="bg-white/10 backdrop-blur text-green-300 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-white/20">✓ 4.9★ Rated</span>
-                <span class="bg-white/10 backdrop-blur text-sky-300 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-white/20">✓ 100+ Destinations</span>
-                <span class="bg-white/10 backdrop-blur text-blue-300 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-white/20">✓ 24/7 Support</span>
+    <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="bg-sky-50 text-sky-700 text-xs font-bold px-4 py-2 rounded-full border border-sky-200 uppercase tracking-wider">Explore the World in Luxury</span>
+            <h1 class="text-5xl md:text-6xl font-outfit font-extrabold text-slate-900 leading-tight mt-6">
+                Your journey to extraordinary <span class="text-sky-600">destinations</span> starts here.
+            </h1>
+            <p class="text-slate-600 mt-6 text-lg leading-relaxed">
+                Handcrafted global tour packages, 5-star resort stays, private guided excursions, and seamless travel itineraries.
+            </p>
+            <div class="mt-8 flex space-x-4">
+                <button type="button" onclick="openModal('tourModal')" class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-lg cursor-pointer">Book Consultation</button>
+                <a href="#destinations" class="border border-slate-300 bg-white text-slate-700 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition">Explore Tours</a>
             </div>
-            <div class="inline-flex items-center space-x-2 bg-sky-500/20 text-sky-200 text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full border border-sky-400/30 mb-6">
-                <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
-                <span>🔥 Summer 2026 Deals — Save Up to 30%</span>
-            </div>
-            <h1 class="text-5xl md:text-8xl font-serif font-bold tracking-tight mt-6 leading-tight">Explore the world with <span class="italic text-sky-400">unforgettable</span> journeys.</h1>
-            <p class="text-sky-100 mt-6 text-lg md:text-xl max-w-2xl mx-auto font-light">Handcrafted luxury itineraries, boutique stays, and private guides — curated for travelers who expect the extraordinary.</p>
-            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-                <a href="#packages" class="bg-gradient-to-r from-sky-500 to-blue-600 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl shadow-sky-500/40 hover:opacity-95 hover:-translate-y-0.5 transition inline-block">Explore Packages →</a>
-                <a href="#contact" class="border-2 border-white/40 bg-white/10 backdrop-blur text-white px-8 py-4 rounded-2xl font-bold hover:bg-white/20 transition inline-block">Plan My Trip</a>
-            </div>
-            <div class="mt-12 flex flex-wrap justify-center gap-8 text-center">
-                <div><div class="text-3xl font-extrabold">12K+</div><div class="text-xs text-sky-200 uppercase tracking-wider mt-1">Happy Travelers</div></div>
-                <div><div class="text-3xl font-extrabold">100+</div><div class="text-xs text-sky-200 uppercase tracking-wider mt-1">Destinations</div></div>
-                <div><div class="text-3xl font-extrabold">4.9★</div><div class="text-xs text-sky-200 uppercase tracking-wider mt-1">Average Rating</div></div>
+        </div>
+        <div class="relative">
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Tropical paradise" class="w-full object-cover h-[480px]">
             </div>
         </div>
     </section>
 
-    <!-- Packages -->
-    <section id="packages" class="py-28 bg-white border-t border-slate-200/60">
+    <!-- Destinations -->
+    <section id="destinations" class="py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-3xl font-outfit font-extrabold text-slate-900">Featured Destinations</h2>
+                <p class="text-slate-500 mt-2">Discover our most popular hand-picked vacation spots for 2026.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=600&q=80" alt="Maldives" class="w-full h-56 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-bold text-slate-900">Maldives Overwater Bungalows</h3>
+                    <p class="text-slate-600 text-sm mt-2">7 Days of luxury beach resort stays, private yacht tours, and snorkeling.</p>
+                    <span class="text-sky-600 font-extrabold text-xl mt-4 block">From $1,450</span>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Paris" class="w-full h-56 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-bold text-slate-900">Romantic Paris & Swiss Alps</h3>
+                    <p class="text-slate-600 text-sm mt-2">Explore the Eiffel Tower, Louvre museum, and scenic alpine train rides.</p>
+                    <span class="text-sky-600 font-extrabold text-xl mt-4 block">From $1,850</span>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali" class="w-full h-56 object-cover rounded-2xl mb-4">
+                    <h3 class="text-xl font-bold text-slate-900">Exotic Bali Heritage Tour</h3>
+                    <p class="text-slate-600 text-sm mt-2">Immerse yourself in Ubud rainforest villas, temples, and pristine beaches.</p>
+                    <span class="text-sky-600 font-extrabold text-xl mt-4 block">From $1,150</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-24 bg-slate-100/50 border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <div class="reveal max-w-2xl mx-auto">
-                <span class="text-sky-600 text-xs font-bold uppercase tracking-widest bg-sky-50 px-3.5 py-1.5 rounded-full border border-sky-200">Featured Tours</span>
-                <h2 class="text-4xl font-serif font-bold text-slate-900 mt-4">Curated Travel Experiences</h2>
-                <p class="text-slate-500 mt-3 text-lg">Handpicked itineraries with luxury stays, private transfers, and expert local guides.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 text-left">
-                <div class="reveal group cursor-pointer relative bg-gradient-to-b from-sky-50/60 to-white rounded-3xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-300" onclick="bookTour('Swiss Alps', '$1,250')">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Alps" class="h-64 w-full object-cover group-hover:scale-105 transition duration-700">
-                        <span class="absolute top-4 left-4 bg-gradient-to-r from-sky-500 to-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">BESTSELLER</span>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-baseline justify-between">
-                            <span class="text-sky-600 font-extrabold text-2xl">$1,250</span>
-                            <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">per person</span>
-                        </div>
-                        <h3 class="text-xl font-bold mt-2 text-slate-900">Swiss Alps Express</h3>
-                        <p class="text-slate-500 text-sm mt-1">7 Days • Zurich, Interlaken, Zermatt</p>
-                        <div class="mt-4 flex items-center gap-4 text-xs text-slate-500">
-                            <span>🏔️ Alpine views</span><span>🚂 Scenic rail</span>
-                        </div>
-                        <button class="mt-6 w-full bg-slate-900 text-white py-3 rounded-2xl text-sm font-bold hover:bg-sky-600 transition cursor-pointer">Book This Tour</button>
-                    </div>
+            <h2 class="text-3xl font-outfit font-extrabold text-slate-900">All-Inclusive Tour Packages</h2>
+            <p class="text-slate-500 mt-2">Everything taken care of from flights to luxury accommodation.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 text-left">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">VIP Honeymoon Package</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Includes private candlelit dinners, couple spa treatments, luxury airport transfers, and 5-star beachfront suites.</p>
+                    <span class="text-sky-600 font-bold">Duration: 7 Days / 6 Nights</span>
                 </div>
-                <div class="reveal group cursor-pointer relative bg-gradient-to-b from-sky-50/60 to-white rounded-3xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-300" style="transition-delay:.1s" onclick="bookTour('Santorini Getaway', '$1,680')">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=80" alt="Santorini" class="h-64 w-full object-cover group-hover:scale-105 transition duration-700">
-                        <span class="absolute top-4 left-4 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">HONEYMOON PICK</span>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-baseline justify-between">
-                            <span class="text-sky-600 font-extrabold text-2xl">$1,680</span>
-                            <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">per person</span>
-                        </div>
-                        <h3 class="text-xl font-bold mt-2 text-slate-900">Santorini Sunset</h3>
-                        <p class="text-slate-500 text-sm mt-1">6 Days • Athens, Santorini, Mykonos</p>
-                        <div class="mt-4 flex items-center gap-4 text-xs text-slate-500">
-                            <span>🏖️ Private beach club</span><span>🍷 Wine tasting</span>
-                        </div>
-                        <button class="mt-6 w-full bg-slate-900 text-white py-3 rounded-2xl text-sm font-bold hover:bg-sky-600 transition cursor-pointer">Book This Tour</button>
-                    </div>
-                </div>
-                <div class="reveal group cursor-pointer relative bg-gradient-to-b from-sky-50/60 to-white rounded-3xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-300" style="transition-delay:.2s" onclick="bookTour('Bali Paradise', '$980')">
-                    <div class="relative overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali" class="h-64 w-full object-cover group-hover:scale-105 transition duration-700">
-                        <span class="absolute top-4 left-4 bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">VALUE PICK</span>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-baseline justify-between">
-                            <span class="text-sky-600 font-extrabold text-2xl">$980</span>
-                            <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">per person</span>
-                        </div>
-                        <h3 class="text-xl font-bold mt-2 text-slate-900">Bali Tropical Paradise</h3>
-                        <p class="text-slate-500 text-sm mt-1">8 Days • Ubud, Seminyak, Uluwatu</p>
-                        <div class="mt-4 flex items-center gap-4 text-xs text-slate-500">
-                            <span>🌺 Villa stays</span><span>🧘 Yoga retreats</span>
-                        </div>
-                        <button class="mt-6 w-full bg-slate-900 text-white py-3 rounded-2xl text-sm font-bold hover:bg-sky-600 transition cursor-pointer">Book This Tour</button>
-                    </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Family Adventure Expedition</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Guided safaris, child-friendly resort activities, private tour guides, and flexible itineraries for all ages.</p>
+                    <span class="text-sky-600 font-bold">Duration: 10 Days / 9 Nights</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Us -->
-    <section id="why-us" class="py-28 bg-gradient-to-b from-sky-50/60 to-white border-t border-sky-100/60">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto reveal">
-                <span class="text-sky-600 font-bold text-xs uppercase tracking-widest bg-sky-100 px-3.5 py-1.5 rounded-full border border-sky-200">Why Wanderlust</span>
-                <h2 class="text-4xl font-serif font-bold text-slate-900 mt-4">Travel Without the Stress</h2>
-                <p class="text-slate-500 mt-3 text-lg">We handle every detail so you can focus on the experience.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-sky-500/30">🧭</div>
-                    <h3 class="text-xl font-bold text-slate-900">Expert Local Guides</h3>
-                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Vetted, English-speaking guides who know every hidden gem and local story.</p>
+    <!-- Modal -->
+    <div id="tourModal" style="display: none;" class="fixed inset-0 z-50 items-center justify-center bg-slate-950/70 backdrop-blur-md p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 relative">
+            <button type="button" onclick="closeModal('tourModal')" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-200 font-bold">✕</button>
+            <h3 class="text-2xl font-outfit font-bold text-slate-900">Plan Your Custom Tour</h3>
+            <p class="text-slate-500 text-sm mt-1">Fill out your dream destination details below.</p>
+            <form onsubmit="handleTour(event)" class="mt-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Full Name</label>
+                    <input required type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-600 focus:outline-none text-sm">
                 </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition" style="transition-delay:.1s">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-600/30">🏨</div>
-                    <h3 class="text-xl font-bold text-slate-900">Boutique Accommodations</h3>
-                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Hand-selected 4–5 star hotels, villas, and unique stays — never generic chains.</p>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Phone Number</label>
+                    <input required type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-600 focus:outline-none text-sm">
                 </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition" style="transition-delay:.2s">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-600 to-purple-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-indigo-600/30">🛡️</div>
-                    <h3 class="text-xl font-bold text-slate-900">24/7 Concierge Support</h3>
-                    <p class="text-slate-600 text-sm mt-2 leading-relaxed">Real humans on call around the clock — before, during, and after your trip.</p>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Preferred Destination</label>
+                    <select class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-600 focus:outline-none text-sm">
+                        <option>Maldives Overwater Bungalows</option>
+                        <option>Romantic Paris & Swiss Alps</option>
+                        <option>Exotic Bali Heritage Tour</option>
+                        <option>Custom International Package</option>
+                    </select>
                 </div>
-            </div>
+                <button type="submit" class="w-full bg-sky-600 text-white py-3.5 rounded-xl font-bold shadow-lg hover:bg-sky-700 transition">Submit Inquiry</button>
+            </form>
         </div>
-    </section>
+    </div>
 
-    <!-- Testimonials -->
-    <section id="testimonials" class="py-28 bg-white border-t border-slate-200/60">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto reveal">
-                <span class="text-sky-600 font-bold text-xs uppercase tracking-widest bg-sky-50 px-3.5 py-1.5 rounded-full border border-sky-200">Traveler Stories</span>
-                <h2 class="text-4xl font-serif font-bold text-slate-900 mt-4">Journeys They Never Forget</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition">
-                    <div class="text-sky-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"The Santorini itinerary was flawless — private catamaran, sunset dinners, zero stress. Best trip we've ever taken."</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-sky-200 font-bold flex items-center justify-center text-sky-700">EC</div>
-                        <div><h4 class="font-bold text-slate-900 text-sm">Emma & Chris</h4><p class="text-xs text-slate-400">Honeymooners, UK</p></div>
-                    </div>
-                </div>
-                <div class="reveal bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition" style="transition-delay:.1s">
-                    <div class="text-sky-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"Our guide in Bali knew every hidden waterfall. This wasn't a tour — it was a once-in-a-lifetime experience."</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-blue-200 font-bold flex items-center justify-center text-blue-700">DR</div>
-                        <div><h4 class="font-bold text-slate-900 text-sm">Daniel Reyes</h4><p class="text-xs text-slate-400">Solo Traveler, US</p></div>
-                    </div>
-                </div>
-                <div class="reveal bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition" style="transition-delay:.2s">
-                    <div class="text-sky-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"Booked last minute and they still delivered perfection. The Alps rail journey was magical. Already planning our next trip!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-indigo-200 font-bold flex items-center justify-center text-indigo-700">SK</div>
-                        <div><h4 class="font-bold text-slate-900 text-sm">Sophie & Kevin</h4><p class="text-xs text-slate-400">Family Trip, Australia</p></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact / CTA -->
-    <section id="contact" class="py-28 bg-gradient-to-br from-sky-600 via-blue-700 to-indigo-800 text-white relative overflow-hidden">
-        <div class="blob w-[500px] h-[500px] bg-sky-400/30 -top-40 -right-40"></div>
-        <div class="blob w-[400px] h-[400px] bg-blue-400/30 -bottom-40 -left-40"></div>
-        <div class="max-w-3xl mx-auto px-6 relative">
-            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl reveal">
-                <div class="text-center mb-8">
-                    <span class="text-sky-600 font-bold text-xs uppercase tracking-widest bg-sky-100 px-3.5 py-1.5 rounded-full border border-sky-200">Free Consultation</span>
-                    <h2 class="text-3xl font-serif font-bold text-slate-900 mt-4">Plan Your Dream Trip</h2>
-                    <p class="text-slate-500 text-sm mt-2">Tell us where you want to go — we'll design the perfect itinerary.</p>
-                </div>
-                <form id="travelForm" onsubmit="handleTravel(event)" class="space-y-4">
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <div>
-                            <label for="travName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
-                            <input required type="text" id="travName" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-sky-500 focus:outline-none" placeholder="Your name">
-                        </div>
-                        <div>
-                            <label for="travEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email *</label>
-                            <input required type="email" id="travEmail" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-sky-500 focus:outline-none" placeholder="your@email.com">
-                        </div>
-                    </div>
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <div>
-                            <label for="travDest" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Dream Destination *</label>
-                            <select id="travDest" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-sky-500 focus:outline-none">
-                                <option value="">Select destination</option>
-                                <option>Swiss Alps</option><option>Santorini</option><option>Bali</option><option>Maldives</option><option>Custom Trip</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="travDate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Travel Dates</label>
-                            <input type="text" id="travDate" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-sky-500 focus:outline-none" placeholder="e.g. June 2026">
-                        </div>
-                    </div>
-                    <div>
-                        <label for="travMsg" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Trip Details</label>
-                        <textarea id="travMsg" rows="3" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-sky-500 focus:outline-none" placeholder="Travelers, budget, special requests..."></textarea>
-                    </div>
-                    <button type="submit" class="w-full bg-gradient-to-r from-sky-500 to-blue-600 text-white py-4 rounded-2xl font-bold shadow-xl shadow-sky-500/30 hover:opacity-95 transition cursor-pointer mt-2">Get Free Itinerary</button>
-                    <p class="text-center text-xs text-slate-500 mt-4">✈️ Free consultation — no obligation</p>
-                </form>
-            </div>
+    <!-- Offer + Price Section -->
+    <section class="py-16 bg-slate-900 text-white text-center border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-4xl font-outfit font-extrabold mb-2">Get 10% Off Today</h3>
+            <p class="text-slate-300 text-sm mb-8">Your business name will go here - This is a live demo</p>
+            <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-2xl shadow-xl transition transform hover:scale-105">Get This Website</a>
         </div>
     </section>
 
     <!-- Footer -->
-    
-    <!-- Newsletter -->
-    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
-        <div class="max-w-3xl mx-auto px-6 text-center">
-            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
-            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
-            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
-                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="bg-white border-t border-slate-200 py-20 text-center">
-        <div class="text-2xl font-serif font-bold text-sky-700 mb-4">Wanderlust</div>
-        <p class="text-slate-600 text-sm">&copy; 2026 Wanderlust Travel Co. All rights reserved.</p>
-        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
-        <div class="mt-8 inline-block bg-sky-50 border border-sky-200 px-8 py-5 rounded-3xl text-sm text-sky-800 shadow-sm max-w-xl">
-            🚀 <strong class="text-slate-900 font-bold">Love this travel website template?</strong>
-            <br>Get your custom travel agency website built by <strong class="text-sky-600 font-bold">Umama Tech Group</strong>.
-            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline">support.umamatech@gmail.com</a>
+    <footer id="why" class="bg-white border-t border-slate-200 py-16 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="font-outfit font-bold text-lg text-slate-900">Umama Travels</span>
+            <p class="text-slate-500 text-sm mt-2">&copy; 2026 Umama Travels. All rights reserved.</p>
+            <div class="mt-8 inline-block bg-slate-50 border border-slate-200 px-6 py-4 rounded-2xl text-sm text-slate-700">
+                🚀 Custom travel agency website solutions built by <strong class="text-sky-600">Umama Tech Group</strong>.
+                Contact: <a href="mailto:support.umamatech@gmail.com" class="font-bold text-sky-600 underline">support.umamatech@gmail.com</a>
+            </div>
         </div>
     </footer>
 
     <script>
-        function bookTour(dest, price) { showToast(`Booking initiated for ${dest} (${price}). Our expert will contact you within 2 hours.`); }
-        function handleTravel(e) {
+        function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+        function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+        function handleTour(e) {
             e.preventDefault();
-            const name = document.getElementById('travName').value;
-            const email = document.getElementById('travEmail').value;
-            if (!name || !email) { showToast('Please fill in all required fields!'); return; }
-            showToast('🎉 Request received! Our travel expert will send your custom itinerary within 24 hours.');
-            document.getElementById('travelForm').reset();
-        }
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 5000); }
-    </script>
-
-    <!-- WhatsApp -->
-    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
-        <span class="text-2xl">💬</span>
-    </a>
-    <!-- Theme Toggle -->
-    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
-
-    <script>
-        function toggleTheme() {
-            const h = document.documentElement;
-            const on = h.classList.toggle('theme-dark');
-            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
-            const b = document.getElementById('themeToggle');
-            if (b) b.innerText = on ? '☀️' : '🌙';
-        }
-        (function(){
-            if (localStorage.getItem('uxTheme') === 'dark') {
-                document.documentElement.classList.add('theme-dark');
-                const b = document.getElementById('themeToggle');
-                if (b) b.innerText = '☀️';
-            }
-        })();
-        function handleNews(e) {
-            e.preventDefault();
-            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
-            document.getElementById('newsEmail').value = '';
+            closeModal('tourModal');
+            const toast = document.getElementById('toast');
+            toast.style.display = 'flex';
+            setTimeout(() => { toast.style.display = 'none'; }, 4000);
         }
     </script>
 </body>

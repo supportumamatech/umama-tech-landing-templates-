@@ -3,386 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedCare Plus™ | Premium Healthcare Clinic - Book Appointment Today</title>
-    <meta name="description" content="Advanced medical clinic with expert doctors, 24/7 emergency care, and state-of-the-art facilities. Book your appointment online today.">
+    <title>Sheba Clinic | Advanced Healthcare & Specialist Medical Center</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
-        .reveal.visible { opacity: 1; transform: none; }
-        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
-        @keyframes pulse-glow { 0%,100% { opacity:.5; } 50% { opacity:1; } }
-        .pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
     </style>
-<style id="ux-upgrade">
-
-@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
-#themeToggle{transition:transform .2s ease}
-#themeToggle:hover{transform:scale(1.12)}
-html.theme-dark{color-scheme:dark}
-html.theme-dark .mesh-gradient{background-image:none!important}
-html.theme-dark .bg-blue-100{background-color:rgba(16,35,63,1)!important}
-html.theme-dark .bg-green-100{background-color:rgba(18,48,32,1)!important}
-html.theme-dark .bg-purple-100{background-color:rgba(39,26,68,1)!important}
-html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
-html.theme-dark .bg-teal-100{background-color:rgba(14,42,51,1)!important}
-html.theme-dark .bg-teal-50{background-color:rgba(10,32,39,1)!important}
-html.theme-dark .bg-teal-50\/30{background-color:rgba(10,32,39,0.3)!important}
-html.theme-dark .bg-teal-50\/50{background-color:rgba(10,32,39,0.5)!important}
-html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
-html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
-html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
-html.theme-dark .border-blue-200{border-color:rgba(39,67,110,1)!important}
-html.theme-dark .border-green-200{border-color:rgba(38,81,57,1)!important}
-html.theme-dark .border-purple-200{border-color:rgba(64,46,121,1)!important}
-html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
-html.theme-dark .border-teal-100{border-color:rgba(20,66,77,1)!important}
-html.theme-dark .border-teal-200{border-color:rgba(27,86,99,1)!important}
-html.theme-dark .from-green-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-purple-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-teal-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .hover\:bg-teal-50:hover{background-color:rgba(10,32,39,1)!important}
-html.theme-dark .hover\:border-teal-200:hover{border-color:rgba(27,86,99,1)!important}
-html.theme-dark .hover\:border-teal-300:hover{border-color:rgba(35,107,124,1)!important}
-html.theme-dark .hover\:text-teal-700:hover{color:#5eead4!important}
-html.theme-dark .text-blue-700{color:#93c5fd!important}
-html.theme-dark .text-green-700{color:#86efac!important}
-html.theme-dark .text-purple-700{color:#c4b5fd!important}
-html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-500{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-600{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-700{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-800{color:rgba(226,232,240,1)!important}
-html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
-html.theme-dark .text-teal-600{color:#5eead4!important}
-html.theme-dark .text-teal-700{color:#5eead4!important}
-html.theme-dark .text-teal-800{color:#5eead4!important}
-html.theme-dark .to-blue-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-pink-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-teal-100{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
-
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
-.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
-@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
-.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
-</style>
 </head>
-<body class="bg-teal-50/30 text-slate-800 antialiased overflow-x-hidden">
-    <div class="blob w-[500px] h-[500px] bg-teal-300 -top-40 -left-40"></div>
-    <div class="blob w-[450px] h-[450px] bg-blue-300 top-1/3 -right-52"></div>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
 
-    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-teal-700 text-white px-6 py-4 rounded-2xl shadow-2xl">
-        <span id="toast-message" class="text-sm font-medium">Booked!</span>
+    <!-- Toast -->
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-white px-6 py-4 rounded-2xl shadow-2xl border border-slate-800 flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-full bg-teal-500/20 text-teal-400 flex items-center justify-center font-bold">✓</div>
+        <span id="toast-message" class="text-sm font-semibold">Appointment booked successfully!</span>
     </div>
 
-    <!-- Header -->
-    <header class="bg-white/95 backdrop-blur-xl border-b border-teal-100 sticky top-0 z-40">
+    <!-- WhatsApp Sticky -->
+    <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white font-bold px-5 py-3.5 rounded-full shadow-2xl flex items-center space-x-2.5 transition-all transform hover:scale-105 border border-green-400">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span class="text-sm font-bold">Order on WhatsApp</span>
+    </a>
+
+    <!-- Navbar -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-2xl font-bold text-teal-700 cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">⚕️ MedCare Plus</div>
-            <nav class="hidden md:flex space-x-6 text-sm font-semibold text-slate-600">
-                <a href="#services" class="hover:text-teal-700 transition">Services</a>
-                <a href="#doctors" class="hover:text-teal-700 transition">Doctors</a>
-                <a href="#testimonials" class="hover:text-teal-700 transition">Reviews</a>
-                <a href="#appointment" class="hover:text-teal-700 transition">Appointment</a>
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <div class="bg-teal-600 text-white w-10 h-10 rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-teal-600/30">+</div>
+                <span class="text-xl font-extrabold text-slate-900">Sheba Clinic</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#services" class="hover:text-teal-600 transition">Services</a>
+                <a href="#doctors" class="hover:text-teal-600 transition">Specialists</a>
+                <a href="#about" class="hover:text-teal-600 transition">About Us</a>
             </nav>
-            <a href="#appointment" class="bg-teal-700 text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-lg hover:bg-teal-800 transition">Book Appointment</a>
+            <button type="button" onclick="openModal('appointModal')" class="bg-teal-600 text-white px-6 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-teal-600/25 hover:bg-teal-700 transition cursor-pointer">Book Appointment</button>
         </div>
     </header>
 
     <!-- Hero -->
     <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
-            <!-- Trust Badges -->
-            <div class="flex flex-wrap gap-3 mb-6">
-                <span class="bg-green-100 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200 shadow-sm">✓ Licensed & Certified</span>
-                <span class="bg-blue-100 text-blue-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-blue-200 shadow-sm">✓ 24/7 Emergency</span>
-                <span class="bg-purple-100 text-purple-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-purple-200 shadow-sm">✓ 15+ Years Experience</span>
+            <span class="bg-teal-50 text-teal-700 text-xs font-bold px-4 py-2 rounded-full border border-teal-200 uppercase tracking-wider">Trusted Healthcare Provider</span>
+            <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 leading-tight mt-6">
+                Compassionate care with advanced <span class="text-teal-600">medical</span> expertise.
+            </h1>
+            <p class="text-slate-600 mt-6 text-lg leading-relaxed">
+                Sheba Clinic offers 24/7 emergency care, specialized diagnostics, and world-class consultation across cardiology, pediatrics, and internal medicine.
+            </p>
+            <div class="mt-8 flex space-x-4">
+                <button type="button" onclick="openModal('appointModal')" class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-lg cursor-pointer">Book Consultation</button>
+                <a href="#services" class="border border-slate-300 bg-white text-slate-700 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition">Our Services</a>
             </div>
-            <span class="bg-teal-100 text-teal-800 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider border border-teal-200 pulse-glow">🔥 First Consultation: 50% OFF</span>
-            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mt-6 leading-tight">Your Health is Our <span class="text-teal-700">Top Priority</span>.</h1>
-            <p class="text-slate-600 mt-6 text-lg leading-relaxed">World-class medical professionals, state-of-the-art diagnostic facilities, and compassionate patient care. Trust us with your health.</p>
-            
-            <!-- Stats Counter -->
-            <div class="mt-8 flex flex-wrap gap-8 text-center">
-                <div><div class="text-3xl font-extrabold text-teal-700">50+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Expert Doctors</div></div>
-                <div><div class="text-3xl font-extrabold text-teal-700">10,000+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Patients Treated</div></div>
-                <div><div class="text-3xl font-extrabold text-teal-700">4.9★</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Patient Rating</div></div>
-            </div>
-            
-            <div class="mt-8 flex flex-col sm:flex-row gap-4">
-                <a href="#appointment" class="bg-teal-700 text-white px-8 py-4 rounded-xl font-bold shadow-2xl hover:bg-teal-800 transition inline-block text-center">Book Consultation</a>
-                <a href="#services" class="border-2 border-teal-200 bg-white text-teal-700 px-8 py-4 rounded-xl font-bold hover:bg-teal-50 transition inline-block text-center">View Services</a>
-            </div>
-            <p class="mt-4 text-xs text-slate-500 text-center">🎁 Free health checkup with first consultation</p>
         </div>
         <div class="relative">
-            <div class="absolute -inset-4 bg-gradient-to-tr from-teal-500/20 to-blue-500/20 rounded-[2.5rem] blur-3xl -z-10"></div>
-            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Doctor" class="rounded-[2.5rem] shadow-2xl w-full object-cover h-[480px] border-4 border-white kenburns">
-            <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-white/40 shadow-xl">
-                <div class="flex items-center justify-between">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Available Now</span>
-                        <p class="text-sm font-bold text-slate-900">Dr. Sarah Johnson</p>
-                        <p class="text-teal-600 text-xs">Cardiologist</p>
-                    </div>
-                    <a href="#appointment" class="bg-teal-700 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-teal-800">Book Now</a>
-                </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" alt="Modern clinic" class="w-full object-cover h-[480px]">
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="py-28 bg-white border-t border-slate-200">
+    <!-- Services -->
+    <section id="services" class="py-24 bg-white border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-2xl mx-auto">
-                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">Our Services</span>
-                <h2 class="text-4xl font-bold text-slate-900 tracking-tight mt-4">Comprehensive Healthcare</h2>
-                <p class="text-slate-500 mt-3 text-lg">Expert medical care across multiple specialties</p>
+                <h2 class="text-3xl font-extrabold text-slate-900">Medical Departments</h2>
+                <p class="text-slate-500 mt-2">Comprehensive health services delivered by expert physicians.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-300 transition duration-300">
-                    <div class="text-4xl mb-4">❤️</div>
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <div class="text-3xl mb-4">❤️</div>
                     <h3 class="text-xl font-bold text-slate-900">Cardiology</h3>
-                    <p class="text-slate-600 text-sm mt-2">Expert heart care with advanced diagnostics and treatment options.</p>
-                    <p class="text-teal-700 font-bold mt-4 text-sm">Starting at $75</p>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">Advanced ECG, echocardiogram, and cardiovascular health risk assessments.</p>
                 </div>
-                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-300 transition duration-300">
-                    <div class="text-4xl mb-4">👶</div>
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <div class="text-3xl mb-4">👶</div>
                     <h3 class="text-xl font-bold text-slate-900">Pediatrics</h3>
-                    <p class="text-slate-600 text-sm mt-2">Specialized care for infants, children, and adolescents.</p>
-                    <p class="text-teal-700 font-bold mt-4 text-sm">Starting at $50</p>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">Specialized care for infants, children, and adolescents with vaccination clinics.</p>
                 </div>
-                <div class="reveal bg-teal-50/50 p-8 rounded-3xl border border-teal-100 hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-300 transition duration-300">
-                    <div class="text-4xl mb-4">🦴</div>
-                    <h3 class="text-xl font-bold text-slate-900">Orthopedics</h3>
-                    <p class="text-slate-600 text-sm mt-2">Bone and joint care with modern surgical techniques.</p>
-                    <p class="text-teal-700 font-bold mt-4 text-sm">Starting at $85</p>
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <div class="text-3xl mb-4">🔬</div>
+                    <h3 class="text-xl font-bold text-slate-900">Diagnostic Laboratory</h3>
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">State-of-the-art pathology lab with accurate and rapid test results.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Doctors Section -->
-    <section id="doctors" class="py-28 bg-teal-50/30 border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto">
-                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">Our Team</span>
-                <h2 class="text-4xl font-bold text-slate-900 tracking-tight mt-4">Meet Our Specialists</h2>
-                <p class="text-slate-500 mt-3 text-lg">Board-certified doctors with years of experience</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-200 transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-teal-100 to-blue-100 rounded-2xl flex items-center justify-center text-6xl mb-4">👩‍⚕️</div>
-                    <h3 class="text-xl font-bold text-slate-900">Dr. Sarah Johnson</h3>
-                    <p class="text-teal-600 text-sm font-semibold">Cardiologist</p>
-                    <p class="text-slate-500 text-xs mt-2">15+ years experience, Harvard Medical School</p>
-                    <a href="#appointment" class="block mt-4 bg-teal-700 text-white text-center py-2 rounded-xl text-sm font-bold hover:bg-teal-800 transition">Book Appointment</a>
+    <!-- Doctors -->
+    <section id="doctors" class="py-24 bg-slate-100/50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-extrabold text-slate-900">Our Specialist Doctors</h2>
+            <p class="text-slate-500 mt-2">Board-certified experts dedicated to your well-being.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 text-left">
+                <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Dr. Ahmed Rahman</h4>
+                    <p class="text-xs text-teal-600 font-bold mt-1">Chief Cardiologist (FCPS)</p>
+                    <p class="text-slate-600 text-sm mt-3">Over 18 years of experience in interventional cardiology.</p>
                 </div>
-                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-200 transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl flex items-center justify-center text-6xl mb-4">👨‍⚕️</div>
-                    <h3 class="text-xl font-bold text-slate-900">Dr. Michael Chen</h3>
-                    <p class="text-teal-600 text-sm font-semibold">Pediatrician</p>
-                    <p class="text-slate-500 text-xs mt-2">12+ years experience, Johns Hopkins</p>
-                    <a href="#appointment" class="block mt-4 bg-teal-700 text-white text-center py-2 rounded-xl text-sm font-bold hover:bg-teal-800 transition">Book Appointment</a>
+                <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Dr. Nusrat Jahan</h4>
+                    <p class="text-xs text-teal-600 font-bold mt-1">Senior Pediatrician (MBBS, MRCP)</p>
+                    <p class="text-slate-600 text-sm mt-3">Expert in child development, neonatal care, and immunization.</p>
                 </div>
-                <div class="reveal bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 hover:border-teal-200 transition duration-300">
-                    <div class="h-48 bg-gradient-to-br from-green-100 to-teal-100 rounded-2xl flex items-center justify-center text-6xl mb-4">👨‍⚕️</div>
-                    <h3 class="text-xl font-bold text-slate-900">Dr. Emily Davis</h3>
-                    <p class="text-teal-600 text-sm font-semibold">Orthopedic Surgeon</p>
-                    <p class="text-slate-500 text-xs mt-2">18+ years experience, Mayo Clinic</p>
-                    <a href="#appointment" class="block mt-4 bg-teal-700 text-white text-center py-2 rounded-xl text-sm font-bold hover:bg-teal-800 transition">Book Appointment</a>
+                <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Dr. Tanvir Hossain</h4>
+                    <p class="text-xs text-teal-600 font-bold mt-1">Internal Medicine Specialist</p>
+                    <p class="text-slate-600 text-sm mt-3">Specializes in chronic disease management and preventive care.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-28 bg-white border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto">
-                <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-50 px-3.5 py-1.5 rounded-full border border-teal-200">Patient Stories</span>
-                <h2 class="text-4xl font-bold text-slate-900 tracking-tight mt-4">What Our Patients Say</h2>
-                <p class="text-slate-500 mt-3 text-lg">Real reviews from our satisfied patients</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-teal-50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl hover:border-teal-200 transition">
-                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"Dr. Johnson saved my life. The cardiology team is exceptional. Highly recommend MedCare Plus!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-teal-200 font-bold flex items-center justify-center text-teal-700">JD</div>
-                        <div>
-                            <h4 class="font-bold text-slate-900 text-sm">John Davis</h4>
-                            <p class="text-xs text-slate-400">Verified Patient</p>
-                        </div>
-                    </div>
+    <!-- Modal -->
+    <div id="appointModal" style="display: none;" class="fixed inset-0 z-50 items-center justify-center bg-slate-950/70 backdrop-blur-md p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 relative">
+            <button type="button" onclick="closeModal('appointModal')" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-200 font-bold">✕</button>
+            <h3 class="text-2xl font-bold text-slate-900">Book Appointment</h3>
+            <p class="text-slate-500 text-sm mt-1">Fill out your details to reserve a doctor consultation.</p>
+            <form onsubmit="handleAppoint(event)" class="mt-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Patient Full Name</label>
+                    <input required type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-600 focus:outline-none text-sm">
                 </div>
-                <div class="reveal bg-teal-50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl hover:border-teal-200 transition">
-                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"Best pediatric care for my kids. Dr. Chen is so patient and caring. Thank you MedCare!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-purple-200 font-bold flex items-center justify-center text-purple-700">SM</div>
-                        <div>
-                            <h4 class="font-bold text-slate-900 text-sm">Sarah Miller</h4>
-                            <p class="text-xs text-slate-400">Verified Patient</p>
-                        </div>
-                    </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Phone Number</label>
+                    <input required type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-600 focus:outline-none text-sm">
                 </div>
-                <div class="reveal bg-teal-50 p-8 rounded-3xl border border-teal-100 hover:shadow-xl hover:border-teal-200 transition">
-                    <div class="text-teal-600 font-bold mb-4">★★★★★</div>
-                    <p class="text-slate-600 text-sm leading-relaxed">"After my knee surgery, I'm back to running. Dr. Davis is amazing. Great facility too!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-green-200 font-bold flex items-center justify-center text-green-700">RB</div>
-                        <div>
-                            <h4 class="font-bold text-slate-900 text-sm">Robert Brown</h4>
-                            <p class="text-xs text-slate-400">Verified Patient</p>
-                        </div>
-                    </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Select Department</label>
+                    <select class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-teal-600 focus:outline-none text-sm">
+                        <option>Cardiology</option>
+                        <option>Pediatrics</option>
+                        <option>Internal Medicine</option>
+                        <option>General Checkup</option>
+                    </select>
                 </div>
-            </div>
+                <button type="submit" class="w-full bg-teal-600 text-white py-3.5 rounded-xl font-bold shadow-lg hover:bg-teal-700 transition">Confirm Appointment</button>
+            </form>
         </div>
-    </section>
+    </div>
 
-    <!-- Appointment Section -->
-    <section id="appointment" class="py-28 bg-teal-700 text-white">
-        <div class="max-w-3xl mx-auto px-6">
-            <div class="bg-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl">
-                <div class="text-center mb-8">
-                    <span class="text-teal-700 font-bold text-xs uppercase tracking-widest bg-teal-100 px-3.5 py-1.5 rounded-full border border-teal-200">Book Now</span>
-                    <h2 class="text-3xl font-bold text-slate-900 mt-4">Schedule Your Appointment</h2>
-                    <p class="text-slate-500 text-sm mt-2">Fill in your details and we'll confirm within 1 hour</p>
-                </div>
-                <form id="apptForm" onsubmit="handleAppt(event)" class="space-y-4">
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <div>
-                            <label for="appName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Patient Name *</label>
-                            <input required type="text" id="appName" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none" placeholder="John Doe">
-                        </div>
-                        <div>
-                            <label for="appPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number *</label>
-                            <input required type="tel" id="appPhone" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none" placeholder="+1 (555) 000-0000">
-                        </div>
-                    </div>
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <div>
-                            <label for="appEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email</label>
-                            <input type="email" id="appEmail" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none" placeholder="john@email.com">
-                        </div>
-                        <div>
-                            <label for="appDept" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Department *</label>
-                            <select id="appDept" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none">
-                                <option value="">Select department</option>
-                                <option>Cardiology</option>
-                                <option>Pediatrics</option>
-                                <option>General Consultation</option>
-                                <option>Orthopedics</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="grid md:grid-cols-2 gap-4">
-                        <div>
-                            <label for="appDate" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Date *</label>
-                            <input required type="date" id="appDate" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none">
-                        </div>
-                        <div>
-                            <label for="appTime" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Time</label>
-                            <select id="appTime" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none">
-                                <option>Morning (9AM-12PM)</option>
-                                <option>Afternoon (12PM-4PM)</option>
-                                <option>Evening (4PM-7PM)</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div>
-                        <label for="appNotes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Medical Concerns</label>
-                        <textarea id="appNotes" rows="3" class="w-full px-4 py-3.5 rounded-2xl border border-slate-200 text-sm bg-slate-50 focus:border-teal-500 focus:outline-none" placeholder="Describe your symptoms or concerns..."></textarea>
-                    </div>
-                    <button type="submit" class="w-full bg-teal-700 text-white py-4 rounded-2xl font-bold shadow-lg hover:bg-teal-800 transition cursor-pointer mt-2">Confirm Appointment</button>
-                    <p class="text-center text-xs text-slate-500 mt-4">🎁 Free health checkup included with first consultation</p>
-                </form>
-            </div>
+    <!-- Offer + Price Section -->
+    <section class="py-16 bg-slate-900 text-white text-center border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-4xl font-extrabold mb-2">Get 10% Off Today</h3>
+            <p class="text-slate-300 text-sm mb-8">Your business name will go here - This is a live demo</p>
+            <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-2xl shadow-xl transition transform hover:scale-105">Get This Website</a>
         </div>
     </section>
 
     <!-- Footer -->
-    
-    <!-- Newsletter -->
-    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
-        <div class="max-w-3xl mx-auto px-6 text-center">
-            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
-            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
-            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
-                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="bg-white border-t border-slate-200 py-20 text-center">
-        <div class="text-2xl font-bold text-teal-700 mb-4">⚕️ MedCare Plus</div>
-        <p class="text-slate-600 text-sm">&copy; 2026 MedCare Plus Clinic. All rights reserved.</p>
-        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
-        <div class="mt-8 inline-block bg-teal-50 border border-teal-200 px-8 py-5 rounded-3xl text-sm text-teal-800 shadow-sm max-w-xl">
-            🚀 <strong class="text-slate-900 font-bold">Love this clinic website template?</strong>
-            <br>Get your custom healthcare website built by <strong class="text-teal-700 font-bold">Umama Tech Group</strong>.
-            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline">support.umamatech@gmail.com</a>
+    <footer id="about" class="bg-white border-t border-slate-200 py-16 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="font-bold text-lg text-slate-900">Sheba Clinic</span>
+            <p class="text-slate-500 text-sm mt-2">&copy; 2026 Sheba Clinic. All rights reserved.</p>
+            <div class="mt-8 inline-block bg-slate-50 border border-slate-200 px-6 py-4 rounded-2xl text-sm text-slate-700">
+                🚀 Custom healthcare website solutions built by <strong class="text-teal-600">Umama Tech Group</strong>.
+                Contact: <a href="mailto:support.umamatech@gmail.com" class="font-bold text-teal-600 underline">support.umamatech@gmail.com</a>
+            </div>
         </div>
     </footer>
 
     <script>
-        function handleAppt(e) { 
-            e.preventDefault(); 
-            const name = document.getElementById('appName').value;
-            const phone = document.getElementById('appPhone').value;
-            const dept = document.getElementById('appDept').value;
-            const date = document.getElementById('appDate').value;
-            
-            if (!name || !phone || !dept || !date) {
-                showToast('Please fill in all required fields!');
-                return;
-            }
-            
-            showToast('🎉 Appointment booked successfully! We will call you within 1 hour to confirm.'); 
-            document.getElementById('apptForm').reset(); 
-        }
-        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 5000); }
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    </script>
-
-    <!-- WhatsApp -->
-    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
-        <span class="text-2xl">💬</span>
-    </a>
-    <!-- Theme Toggle -->
-    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
-
-    <script>
-        function toggleTheme() {
-            const h = document.documentElement;
-            const on = h.classList.toggle('theme-dark');
-            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
-            const b = document.getElementById('themeToggle');
-            if (b) b.innerText = on ? '☀️' : '🌙';
-        }
-        (function(){
-            if (localStorage.getItem('uxTheme') === 'dark') {
-                document.documentElement.classList.add('theme-dark');
-                const b = document.getElementById('themeToggle');
-                if (b) b.innerText = '☀️';
-            }
-        })();
-        function handleNews(e) {
+        function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+        function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+        function handleAppoint(e) {
             e.preventDefault();
-            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
-            document.getElementById('newsEmail').value = '';
+            closeModal('appointModal');
+            const toast = document.getElementById('toast');
+            toast.style.display = 'flex';
+            setTimeout(() => { toast.style.display = 'none'; }, 4000);
         }
     </script>
 </body>

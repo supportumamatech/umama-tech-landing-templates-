@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SweetCrumbs™ | Premium Artisanal Bakery & Custom Cake Studio</title>
+    <title>Sweet Cakes by Umama | Premium Artisanal Bakery & Custom Cake Studio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
     <style>
@@ -13,85 +13,9 @@
             background-image: radial-gradient(at 0% 0%, rgba(244, 114, 182, 0.15) 0px, transparent 50%),
                               radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
         }
-        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
-        .reveal.visible { opacity: 1; transform: none; }
-        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
-        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-        .floaty { animation: floaty 6s ease-in-out infinite; }
     </style>
-<style id="ux-upgrade">
-
-@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
-#themeToggle{transition:transform .2s ease}
-#themeToggle:hover{transform:scale(1.12)}
-html.theme-dark{color-scheme:dark}
-html.theme-dark .mesh-gradient{background-image:none!important}
-html.theme-dark .bg-blue-100\/80{background-color:rgba(16,35,63,0.8)!important}
-html.theme-dark .bg-green-100\/80{background-color:rgba(18,48,32,0.8)!important}
-html.theme-dark .bg-pink-100{background-color:rgba(54,24,42,1)!important}
-html.theme-dark .bg-pink-100\/80{background-color:rgba(54,24,42,0.8)!important}
-html.theme-dark .bg-pink-50{background-color:rgba(42,18,32,1)!important}
-html.theme-dark .bg-purple-100{background-color:rgba(39,26,68,1)!important}
-html.theme-dark .bg-purple-100\/80{background-color:rgba(39,26,68,0.8)!important}
-html.theme-dark .bg-slate-100{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .bg-slate-100\/50{background-color:rgba(22,33,58,0.5)!important}
-html.theme-dark .bg-slate-200{background-color:rgba(30,41,59,1)!important}
-html.theme-dark .bg-slate-50{background-color:rgba(15,23,42,1)!important}
-html.theme-dark .bg-slate-50\/50{background-color:rgba(15,23,42,0.5)!important}
-html.theme-dark .bg-slate-50\/80{background-color:rgba(15,23,42,0.8)!important}
-html.theme-dark .bg-slate-900{background-color:rgba(22,32,58,1)!important}
-html.theme-dark .bg-slate-900\/95{background-color:rgba(22,32,58,0.95)!important}
-html.theme-dark .bg-slate-950\/70{background-color:rgba(10,15,30,0.7)!important}
-html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
-html.theme-dark .bg-white\/50{background-color:rgba(16,26,48,0.5)!important}
-html.theme-dark .bg-white\/80{background-color:rgba(16,26,48,0.8)!important}
-html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
-html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
-html.theme-dark .border-blue-200\/60{border-color:rgba(39,67,110,0.6)!important}
-html.theme-dark .border-green-200\/60{border-color:rgba(38,81,57,0.6)!important}
-html.theme-dark .border-pink-200{border-color:rgba(99,40,74,1)!important}
-html.theme-dark .border-pink-200\/60{border-color:rgba(99,40,74,0.6)!important}
-html.theme-dark .border-pink-200\/80{border-color:rgba(99,40,74,0.8)!important}
-html.theme-dark .border-purple-200\/60{border-color:rgba(64,46,121,0.6)!important}
-html.theme-dark .border-slate-100{border-color:rgba(38,50,77,1)!important}
-html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
-html.theme-dark .border-slate-200\/60{border-color:rgba(46,61,92,0.6)!important}
-html.theme-dark .border-slate-200\/80{border-color:rgba(46,61,92,0.8)!important}
-html.theme-dark .from-pink-50{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .hover\:bg-slate-200:hover{background-color:rgba(30,41,59,1)!important}
-html.theme-dark .hover\:bg-slate-800:hover{background-color:rgba(28,39,64,1)!important}
-html.theme-dark .hover\:border-pink-300:hover{border-color:rgba(122,51,93,1)!important}
-html.theme-dark .hover\:text-pink-600:hover{color:#f9a8d4!important}
-html.theme-dark .hover\:text-pink-800:hover{color:#f9a8d4!important}
-html.theme-dark .text-blue-700{color:#93c5fd!important}
-html.theme-dark .text-green-600{color:#86efac!important}
-html.theme-dark .text-green-700{color:#86efac!important}
-html.theme-dark .text-pink-600{color:#f9a8d4!important}
-html.theme-dark .text-pink-700{color:#f9a8d4!important}
-html.theme-dark .text-purple-600{color:#c4b5fd!important}
-html.theme-dark .text-purple-700{color:#c4b5fd!important}
-html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-500{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-600{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-700{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
-html.theme-dark .to-pink-50{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-purple-50{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
-
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
-.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
-@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
-.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
-</style>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased selection:bg-pink-600 selection:text-white mesh-gradient min-h-screen overflow-x-hidden">
-    <div class="blob w-[500px] h-[500px] bg-pink-300 -top-40 -left-40"></div>
-    <div class="blob w-[450px] h-[450px] bg-purple-300 top-1/3 -right-52"></div>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-pink-600 selection:text-white mesh-gradient min-h-screen">
 
     <!-- Toast Notification -->
     <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-slate-900/95 text-white px-6 py-4 rounded-2xl shadow-2xl backdrop-blur-md flex items-center space-x-3 border border-slate-800 transform transition-all duration-300">
@@ -99,13 +23,19 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
         <span id="toast-message" class="text-sm font-semibold">Action completed successfully!</span>
     </div>
 
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white font-bold px-5 py-3.5 rounded-full shadow-2xl flex items-center space-x-2.5 transition-all transform hover:scale-105 border border-green-400">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span class="text-sm font-bold">Order on WhatsApp</span>
+    </a>
+
     <!-- Sticky Glass Navbar -->
-    <header class="bg-white/80 backdrop-blur-xl border-b border-slate-200/80 sticky top-0 z-40 transition-all">
+    <header class="bg-white/90 backdrop-blur-xl border-b border-slate-200/80 sticky top-0 z-40 transition-all">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-3 cursor-pointer group" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
                 <div class="bg-gradient-to-tr from-pink-600 to-purple-600 text-white w-11 h-11 rounded-2xl flex items-center justify-center font-black text-xl shadow-lg shadow-pink-600/30 group-hover:scale-105 transition">SC</div>
                 <div>
-                    <span class="text-xl font-extrabold tracking-tight block text-slate-900">SweetCrumbs</span>
+                    <span class="text-xl font-extrabold tracking-tight block text-slate-900">Sweet Cakes by Umama</span>
                     <span class="text-[10px] uppercase tracking-widest text-pink-600 font-bold block">Artisanal Bakery</span>
                 </div>
             </div>
@@ -124,49 +54,48 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
     <!-- Hero Section -->
     <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
-            <!-- Trust Badges -->
-            <div class="flex flex-wrap gap-3 mb-6">
-                <span class="bg-green-100/80 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200/60 shadow-sm">✓ 5-Star Rated</span>
-                <span class="bg-blue-100/80 text-blue-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-blue-200/60 shadow-sm">✓ Same Day Delivery</span>
-                <span class="bg-purple-100/80 text-purple-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-purple-200/60 shadow-sm">✓ 100% Organic</span>
-            </div>
             <div class="inline-flex items-center space-x-2 bg-pink-100/80 text-pink-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider mb-6 border border-pink-200/60 shadow-sm">
                 <span class="w-2 h-2 rounded-full bg-pink-600 animate-pulse"></span>
-                <span>🔥 Limited Time: 15% OFF First Order</span>
+                <span>Award-Winning Bakery Studio</span>
             </div>
-            <h1 class="text-4xl md:text-6xl font-serif font-bold text-slate-900 leading-[1.1] tracking-tight">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold text-slate-900 leading-[1.1] tracking-tight">
                 Crafting sweet moments into <span class="bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent italic">memories</span>.
             </h1>
             <p class="text-slate-600 mt-6 text-lg font-normal leading-relaxed max-w-xl">
-                Handcrafted daily using organic Madagascar vanilla, Belgian dark chocolate, and farm-fresh strawberries. Perfect for weddings, birthdays, and celebrations.
+                Handcrafted daily using organic Madagascar vanilla, Belgian dark chocolate, and farm-fresh strawberries. Designed for weddings, birthdays, and elite celebrations.
             </p>
-            
-            <!-- Stats Counter -->
-            <div class="mt-8 flex flex-wrap gap-8 text-center">
-                <div><div class="text-3xl font-extrabold text-pink-600">5,000+</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Cakes Delivered</div></div>
-                <div><div class="text-3xl font-extrabold text-pink-600">4.9★</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Customer Rating</div></div>
-                <div><div class="text-3xl font-extrabold text-pink-600">100%</div><div class="text-xs text-slate-500 uppercase tracking-wider mt-1">Organic</div></div>
-            </div>
-            
             <div class="mt-8 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-                <button type="button" onclick="openModal('customModal')" class="bg-gradient-to-r from-pink-600 to-purple-600 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl shadow-pink-600/30 hover:opacity-95 transition text-center cursor-pointer flex items-center justify-center space-x-2">
-                    <span>Order Custom Cake</span>
-                    <span class="text-pink-200">→</span>
+                <button type="button" onclick="openModal('customModal')" class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl hover:bg-slate-800 transition text-center cursor-pointer flex items-center justify-center space-x-2">
+                    <span>Design Custom Cake</span>
+                    <span class="text-pink-400">→</span>
                 </button>
-                <a href="#menu" class="border-2 border-slate-200 bg-white/50 backdrop-blur text-slate-700 px-8 py-4 rounded-2xl font-bold hover:bg-slate-100 transition text-center flex items-center justify-center">View Menu</a>
+                <a href="#menu" class="border-2 border-slate-200 bg-white/50 backdrop-blur text-slate-700 px-8 py-4 rounded-2xl font-bold hover:bg-slate-100 transition text-center flex items-center justify-center">Explore Menu</a>
             </div>
-            <p class="mt-4 text-xs text-slate-500 text-center">🎁 Free delivery on orders over $75</p>
+            <div class="mt-12 pt-8 border-t border-slate-200/60 flex items-center space-x-8 text-sm text-slate-600 font-medium">
+                <div>
+                    <div class="text-2xl font-extrabold text-slate-900">4.9/5</div>
+                    <div class="text-xs text-slate-500 mt-0.5">★ Over 2,800+ Reviews</div>
+                </div>
+                <div class="w-px h-8 bg-slate-200"></div>
+                <div>
+                    <div class="text-2xl font-extrabold text-slate-900">100%</div>
+                    <div class="text-xs text-slate-500 mt-0.5">Organic Ingredients</div>
+                </div>
+                <div class="w-px h-8 bg-slate-200"></div>
+                <div>
+                    <div class="text-2xl font-extrabold text-slate-900">24h</div>
+                    <div class="text-xs text-slate-500 mt-0.5">Fresh Delivery</div>
+                </div>
+            </div>
         </div>
         <div class="relative">
             <div class="absolute -inset-4 bg-gradient-to-tr from-pink-500/25 to-purple-500/25 rounded-[2.5rem] blur-3xl -z-10"></div>
-            <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white bg-white floaty">
-                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Artisanal Cake" class="w-full object-cover h-[525px] hover:scale-105 transition duration-700 kenburns">
-                <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">BEST SELLER</div>
+            <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white bg-white">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Artisanal Cake" class="w-full object-cover h-[525px] hover:scale-105 transition duration-700">
                 <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-5 rounded-2xl border border-white/40 shadow-xl flex items-center justify-between">
                     <div>
                         <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Featured Masterpiece</span>
                         <h4 class="text-lg font-bold text-slate-900">Velvet Strawberry Dream</h4>
-                        <p class="text-pink-600 font-bold text-sm mt-1">$45.00 <span class="text-slate-400 line-through text-xs">$55.00</span></p>
                     </div>
                     <button type="button" onclick="quickOrder('Velvet Strawberry', '$45.00')" class="bg-pink-600 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-pink-700 cursor-pointer">Order Now</button>
                 </div>
@@ -180,14 +109,14 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
             <div class="text-center max-w-2xl mx-auto">
                 <span class="text-pink-600 font-bold text-xs uppercase tracking-widest bg-pink-50 px-3.5 py-1.5 rounded-full border border-pink-200">Our Collection</span>
                 <h2 class="text-4xl font-serif font-bold text-slate-900 tracking-tight mt-4">Signature Flavors & Cakes</h2>
-                <p class="text-slate-500 mt-3 text-lg">Baked fresh every morning by master pastry chefs. <span class="text-pink-600 font-bold">Free delivery on orders $75+</span></p>
+                <p class="text-slate-500 mt-3 text-lg">Baked fresh every morning by master pastry chefs.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
                 <!-- Item 1 -->
-                <div class="reveal bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 group relative">
-                    <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">BEST SELLER</div>
+                <div class="bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl transition duration-300 group">
                     <div class="overflow-hidden rounded-2xl h-64 relative bg-slate-200">
                         <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=600&q=80" alt="Velvet Strawberry" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur text-slate-900 px-3 py-1 rounded-full text-xs font-bold shadow">Best Seller</span>
                     </div>
                     <h3 class="text-xl font-bold mt-6 text-slate-900">Velvet Strawberry</h3>
                     <p class="text-slate-500 text-sm mt-2 leading-relaxed">Rich red velvet sponge layered with fresh cream cheese and organic strawberries.</p>
@@ -195,16 +124,15 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                         <div>
                             <span class="text-xs text-slate-400 block">Starting at</span>
                             <span class="text-pink-600 font-extrabold text-2xl">$45.00</span>
-                            <span class="text-slate-400 line-through text-xs ml-1">$55.00</span>
                         </div>
-                        <button type="button" onclick="quickOrder('Velvet Strawberry', '$45.00')" class="bg-gradient-to-r from-pink-600 to-purple-600 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-pink-600/30 hover:opacity-95 transition cursor-pointer">Order Now</button>
+                        <button type="button" onclick="quickOrder('Velvet Strawberry', '$45.00')" class="bg-white text-slate-900 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-pink-600 hover:text-white hover:border-pink-600 transition shadow-sm cursor-pointer">Quick Order</button>
                     </div>
                 </div>
                 <!-- Item 2 -->
-                <div class="reveal bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 group relative">
-                    <div class="absolute top-4 left-4 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">CHEF'S PICK</div>
+                <div class="bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl transition duration-300 group">
                     <div class="overflow-hidden rounded-2xl h-64 relative bg-slate-200">
                         <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Double Chocolate Truffle" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur text-slate-900 px-3 py-1 rounded-full text-xs font-bold shadow">Chef's Pick</span>
                     </div>
                     <h3 class="text-xl font-bold mt-6 text-slate-900">Double Chocolate Truffle</h3>
                     <p class="text-slate-500 text-sm mt-2 leading-relaxed">Decadent Belgian chocolate ganache wrapped in moist dark sponge cake.</p>
@@ -213,14 +141,14 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                             <span class="text-xs text-slate-400 block">Starting at</span>
                             <span class="text-pink-600 font-extrabold text-2xl">$50.00</span>
                         </div>
-                        <button type="button" onclick="quickOrder('Double Chocolate Truffle', '$50.00')" class="bg-gradient-to-r from-pink-600 to-purple-600 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-pink-600/30 hover:opacity-95 transition cursor-pointer">Order Now</button>
+                        <button type="button" onclick="quickOrder('Double Chocolate Truffle', '$50.00')" class="bg-white text-slate-900 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-pink-600 hover:text-white hover:border-pink-600 transition shadow-sm cursor-pointer">Quick Order</button>
                     </div>
                 </div>
                 <!-- Item 3 -->
-                <div class="reveal bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl hover:-translate-y-1.5 transition duration-300 group relative">
-                    <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">CLASSIC</div>
+                <div class="bg-slate-50/80 rounded-3xl p-6 border border-slate-200/80 hover:shadow-2xl transition duration-300 group">
                     <div class="overflow-hidden rounded-2xl h-64 relative bg-slate-200">
                         <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=600&q=80" alt="Vanilla Bean Dream" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur text-slate-900 px-3 py-1 rounded-full text-xs font-bold shadow">Classic</span>
                     </div>
                     <h3 class="text-xl font-bold mt-6 text-slate-900">Vanilla Bean Dream</h3>
                     <p class="text-slate-500 text-sm mt-2 leading-relaxed">Classic Madagascar vanilla bean sponge with light whipped buttercream frosting.</p>
@@ -228,16 +156,10 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                         <div>
                             <span class="text-xs text-slate-400 block">Starting at</span>
                             <span class="text-pink-600 font-extrabold text-2xl">$40.00</span>
-                            <span class="text-green-600 text-xs font-bold ml-1">POPULAR</span>
                         </div>
-                        <button type="button" onclick="quickOrder('Vanilla Bean Dream', '$40.00')" class="bg-gradient-to-r from-pink-600 to-purple-600 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-pink-600/30 hover:opacity-95 transition cursor-pointer">Order Now</button>
+                        <button type="button" onclick="quickOrder('Vanilla Bean Dream', '$40.00')" class="bg-white text-slate-900 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-pink-600 hover:text-white hover:border-pink-600 transition shadow-sm cursor-pointer">Quick Order</button>
                     </div>
                 </div>
-            </div>
-            
-            <!-- View All CTA -->
-            <div class="text-center mt-12">
-                <button type="button" onclick="openModal('customModal')" class="bg-slate-900 text-white px-10 py-4 rounded-2xl font-bold shadow-2xl hover:bg-slate-800 transition cursor-pointer">View Full Menu & Custom Orders</button>
             </div>
         </div>
     </section>
@@ -246,21 +168,21 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
     <section id="features" class="py-28 bg-slate-100/50 border-t border-slate-200/60">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-2xl mx-auto">
-                <h2 class="text-4xl font-serif font-bold text-slate-900">The SweetCrumbs Standard</h2>
+                <h2 class="text-4xl font-serif font-bold text-slate-900">The Sweet Cakes by Umama Standard</h2>
                 <p class="text-slate-500 mt-3 text-lg">Why thousands of families trust us for their biggest milestones.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
                     <div class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center font-bold text-xl mb-6">🌱</div>
                     <h3 class="text-xl font-bold text-slate-900">100% Organic Ingredients</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">We source organic flour, free-range eggs, and premium Belgian chocolate with zero artificial preservatives.</p>
                 </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
                     <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center font-bold text-xl mb-6">🚚</div>
                     <h3 class="text-xl font-bold text-slate-900">Temperature Controlled Delivery</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">Your cake arrives in pristine, gallery-ready condition via our specialized refrigerated vehicles.</p>
                 </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
                     <div class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center font-bold text-xl mb-6">✨</div>
                     <h3 class="text-xl font-bold text-slate-900">Custom Design Mastery</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">From wedding showpieces to corporate milestones, our master decorators bring your vision to life.</p>
@@ -277,7 +199,7 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                 <p class="text-slate-500 mt-3 text-lg">Read real reviews from our happy customers.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition">
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
                     <div class="text-pink-600 font-bold mb-4">★★★★★</div>
                     <p class="text-slate-600 text-sm leading-relaxed">"The custom wedding cake was an absolute masterpiece! Everyone loved the strawberry flavor and design."</p>
                     <div class="mt-6 flex items-center space-x-3">
@@ -288,7 +210,7 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                         </div>
                     </div>
                 </div>
-                <div class="reveal bg-slate-50 p-8 rounded-3xl border border-slate-200 hover:shadow-xl transition">
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
                     <div class="text-pink-600 font-bold mb-4">★★★★★</div>
                     <p class="text-slate-600 text-sm leading-relaxed">"Super moist chocolate truffle and delivered on time right to my doorstep in pristine condition."</p>
                     <div class="mt-6 flex items-center space-x-3">
@@ -315,28 +237,28 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
     </section>
 
     <!-- FAQ Section -->
-    <section id="faq" class="py-28 bg-white border-t border-slate-200/60">
+    <section id="faq" class="py-28 bg-slate-50 border-t border-slate-200/60">
         <div class="max-w-4xl mx-auto px-6">
             <div class="text-center">
                 <h2 class="text-4xl font-serif font-bold text-slate-900">Frequently Asked Questions</h2>
                 <p class="text-slate-500 mt-3 text-lg">Got questions? We've got answers.</p>
             </div>
             <div class="mt-16 space-y-4">
-                <div class="reveal bg-slate-50 border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-pink-300 hover:shadow-md transition" onclick="toggleFaq(this)">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 cursor-pointer" onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center font-bold text-slate-900">
                         <span>How far in advance should I order a custom cake?</span>
                         <span class="text-pink-600 text-xl font-normal">+</span>
                     </div>
                     <p class="text-slate-600 text-sm mt-3 hidden leading-relaxed">We recommend placing custom celebration orders at least 3 to 5 days in advance. For large weddings, 2 to 4 weeks notice is ideal.</p>
                 </div>
-                <div class="reveal bg-slate-50 border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-pink-300 hover:shadow-md transition" onclick="toggleFaq(this)">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 cursor-pointer" onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center font-bold text-slate-900">
                         <span>Do you offer gluten-free or vegan options?</span>
                         <span class="text-pink-600 text-xl font-normal">+</span>
                     </div>
                     <p class="text-slate-600 text-sm mt-3 hidden leading-relaxed">Yes! We offer delicious gluten-free and plant-based vegan cake options upon request in our custom order form.</p>
                 </div>
-                <div class="reveal bg-slate-50 border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-pink-300 hover:shadow-md transition" onclick="toggleFaq(this)">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 cursor-pointer" onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center font-bold text-slate-900">
                         <span>How does safe delivery work?</span>
                         <span class="text-pink-600 text-xl font-normal">+</span>
@@ -387,28 +309,24 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
         </div>
     </div>
 
-    <!-- Footer -->
-    
-    <!-- Newsletter -->
-    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
-        <div class="max-w-3xl mx-auto px-6 text-center">
-            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
-            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
-            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
-                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
-            </form>
+    <!-- Offer + Price Section -->
+    <section class="py-16 bg-gradient-to-r from-slate-900 via-purple-950 to-slate-900 text-white text-center border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <span class="bg-pink-500/20 text-pink-400 text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full border border-pink-500/30">Limited Time Promotion</span>
+            <h3 class="text-4xl font-serif font-extrabold mt-4 mb-2">Get 10% Off Today</h3>
+            <p class="text-slate-300 text-sm mb-8">Your business name will go here - This is a live demo</p>
+            <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-2xl shadow-2xl transition transform hover:scale-105">Get This Website</a>
         </div>
     </section>
 
+    <!-- Footer -->
     <footer class="bg-white border-t border-slate-200 py-20">
         <div class="max-w-7xl mx-auto px-6 text-center">
             <div class="flex items-center justify-center space-x-3 mb-6 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
                 <div class="bg-gradient-to-tr from-pink-600 to-purple-600 text-white w-9 h-9 rounded-xl flex items-center justify-center font-bold text-lg">SC</div>
-                <span class="text-lg font-extrabold text-slate-900">SweetCrumbs Bakery Studio</span>
+                <span class="text-lg font-extrabold text-slate-900">Sweet Cakes by Umama Bakery Studio</span>
             </div>
-            <p class="text-slate-500 text-sm">&copy; 2026 SweetCrumbs. All rights reserved.</p>
-        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
+            <p class="text-slate-500 text-sm">&copy; 2026 Sweet Cakes by Umama. All rights reserved.</p>
 
             <!-- Umama Tech Group Agency Upsell -->
             <div class="mt-10 inline-block bg-gradient-to-r from-pink-50 via-purple-50 to-pink-50 border border-pink-200/80 px-8 py-5 rounded-3xl text-sm text-slate-700 shadow-lg shadow-pink-600/5 max-w-2xl">
@@ -458,11 +376,6 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
             }, 4000);
         }
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
         function toggleFaq(element) {
             const p = element.querySelector('p');
             const sign = element.querySelector('span:last-child');
@@ -473,35 +386,6 @@ html.theme-dark .via-slate-800{background-color:#0d1526!important;background-ima
                 p.classList.add('hidden');
                 sign.innerText = '+';
             }
-        }
-    </script>
-
-    <!-- WhatsApp -->
-    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
-        <span class="text-2xl">💬</span>
-    </a>
-    <!-- Theme Toggle -->
-    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
-
-    <script>
-        function toggleTheme() {
-            const h = document.documentElement;
-            const on = h.classList.toggle('theme-dark');
-            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
-            const b = document.getElementById('themeToggle');
-            if (b) b.innerText = on ? '☀️' : '🌙';
-        }
-        (function(){
-            if (localStorage.getItem('uxTheme') === 'dark') {
-                document.documentElement.classList.add('theme-dark');
-                const b = document.getElementById('themeToggle');
-                if (b) b.innerText = '☀️';
-            }
-        })();
-        function handleNews(e) {
-            e.preventDefault();
-            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
-            document.getElementById('newsEmail').value = '';
         }
     </script>
 </body>

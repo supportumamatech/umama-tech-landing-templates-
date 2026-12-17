@@ -3,320 +3,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AuraVogue™ | Premium Sustainable Fashion - Shop Now</title>
-    <meta name="description" content="Minimalist sustainable fashion with organic linen and virgin wool. Free shipping on orders $150+. Shop the latest collection today.">
+    <title>Umama Fashion House | Minimalist Apparel & Contemporary Style</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
     <style>
-        .font-serif { font-family: 'Cormorant Garamond', serif; }
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
-        .reveal.visible { opacity: 1; transform: none; }
-        .blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .3; pointer-events: none; }
-        @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-        .floaty { animation: floaty 6s ease-in-out infinite; }
+        .font-cinzel { font-family: 'Cinzel', serif; }
     </style>
-<style id="ux-upgrade">
-
-@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-body{animation:pageIn .7s cubic-bezier(.22,1,.36,1) both}
-#themeToggle{transition:transform .2s ease}
-#themeToggle:hover{transform:scale(1.12)}
-html.theme-dark{color-scheme:dark}
-html.theme-dark .mesh-gradient{background-image:none!important}
-html.theme-dark .bg-blue-100{background-color:rgba(16,35,63,1)!important}
-html.theme-dark .bg-green-100{background-color:rgba(18,48,32,1)!important}
-html.theme-dark .bg-purple-100{background-color:rgba(39,26,68,1)!important}
-html.theme-dark .bg-stone-100{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .bg-stone-200{background-color:rgba(30,41,59,1)!important}
-html.theme-dark .bg-stone-200\/80{background-color:rgba(30,41,59,0.8)!important}
-html.theme-dark .bg-stone-50{background-color:rgba(15,23,42,1)!important}
-html.theme-dark .bg-stone-900{background-color:rgba(22,32,58,1)!important}
-html.theme-dark .bg-white{background-color:rgba(16,26,48,1)!important}
-html.theme-dark .bg-white\/90{background-color:rgba(16,26,48,0.9)!important}
-html.theme-dark .bg-white\/95{background-color:rgba(16,26,48,0.95)!important}
-html.theme-dark .border-blue-200{border-color:rgba(39,67,110,1)!important}
-html.theme-dark .border-green-200{border-color:rgba(38,81,57,1)!important}
-html.theme-dark .border-purple-200{border-color:rgba(64,46,121,1)!important}
-html.theme-dark .border-slate-200{border-color:rgba(46,61,92,1)!important}
-html.theme-dark .border-stone-200{border-color:rgba(46,61,92,1)!important}
-html.theme-dark .border-stone-300{border-color:rgba(58,76,110,1)!important}
-html.theme-dark .from-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .hover\:bg-slate-100:hover{background-color:rgba(22,33,58,1)!important}
-html.theme-dark .hover\:bg-stone-50:hover{background-color:rgba(15,23,42,1)!important}
-html.theme-dark .hover\:bg-stone-800:hover{background-color:rgba(28,39,64,1)!important}
-html.theme-dark .hover\:border-stone-300:hover{border-color:rgba(58,76,110,1)!important}
-html.theme-dark .hover\:text-stone-900:hover{color:rgba(241,245,249,1)!important}
-html.theme-dark .text-blue-700{color:#93c5fd!important}
-html.theme-dark .text-green-700{color:#86efac!important}
-html.theme-dark .text-purple-700{color:#c4b5fd!important}
-html.theme-dark .text-slate-400{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-slate-900{color:rgba(241,245,249,1)!important}
-html.theme-dark .text-stone-400{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-stone-500{color:rgba(148,163,184,1)!important}
-html.theme-dark .text-stone-600{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-stone-700{color:rgba(203,213,225,1)!important}
-html.theme-dark .text-stone-900{color:rgba(241,245,249,1)!important}
-html.theme-dark .to-slate-900{background-color:#0d1526!important;background-image:none!important}
-html.theme-dark .via-slate-800{background-color:#0d1526!important;background-image:none!important}
-
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
-.kenburns{animation:kenburns 24s ease-in-out infinite alternate}
-@keyframes bgZoom{from{background-size:100% 100%}to{background-size:115% 115%}}
-.bg-zoom{animation:bgZoom 30s ease-in-out infinite alternate}
-</style>
 </head>
-<body class="bg-stone-50 text-stone-900 antialiased selection:bg-stone-900 selection:text-white overflow-x-hidden">
-    <div class="blob w-[500px] h-[500px] bg-stone-300 -top-40 -left-40"></div>
-    <div class="blob w-[450px] h-[450px] bg-amber-200/60 top-1/3 -right-52"></div>
+<body class="bg-zinc-50 text-zinc-900 antialiased selection:bg-black selection:text-white">
 
-    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-stone-900 text-white px-6 py-4 rounded-2xl shadow-2xl backdrop-blur-md flex items-center space-x-3 border border-stone-800">
-        <span class="text-stone-400">✓</span>
-        <span id="toast-message" class="text-sm font-medium">Added to bag successfully!</span>
+    <!-- Toast -->
+    <div id="toast" style="display: none;" class="fixed bottom-6 right-6 z-50 bg-zinc-900 text-white px-6 py-4 rounded-2xl shadow-2xl border border-zinc-800 flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-full bg-white/20 text-white flex items-center justify-center font-bold">✓</div>
+        <span id="toast-message" class="text-sm font-semibold">Item added to cart!</span>
     </div>
 
-    <!-- Header -->
-    <header class="bg-white/95 backdrop-blur-xl border-b border-stone-200 sticky top-0 z-40">
+    <!-- WhatsApp Sticky -->
+    <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 left-6 z-50 bg-green-500 hover:bg-green-600 text-white font-bold px-5 py-3.5 rounded-full shadow-2xl flex items-center space-x-2.5 transition-all transform hover:scale-105 border border-green-400">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span class="text-sm font-bold">Order on WhatsApp</span>
+    </a>
+
+    <!-- Navbar -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-zinc-200 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-xl font-extrabold tracking-widest uppercase cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">AuraVogue</div>
-            <nav class="hidden md:flex space-x-6 text-sm font-medium text-stone-600">
-                <a href="#collection" class="hover:text-stone-900 transition">Collection</a>
-                <a href="#features" class="hover:text-stone-900 transition">Sustainability</a>
-                <a href="#reviews" class="hover:text-stone-900 transition">Reviews</a>
-            </nav>
-            <div class="flex items-center space-x-4">
-                <button type="button" onclick="openBag()" class="bg-stone-900 text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-stone-800 transition cursor-pointer shadow-md">Bag (<span id="cartCount">0</span>)</button>
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <span class="text-xl font-cinzel font-extrabold tracking-widest text-zinc-900">UFH</span>
+                <span class="text-xs uppercase tracking-widest text-zinc-500 font-semibold hidden sm:inline">Umama Fashion House</span>
             </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-zinc-600">
+                <a href="#collection" class="hover:text-black transition">New Arrival</a>
+                <a href="#lookbook" class="hover:text-black transition">Lookbook</a>
+                <a href="#about" class="hover:text-black transition">About</a>
+            </nav>
+            <button type="button" onclick="openModal('shopModal')" class="bg-black text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition cursor-pointer">Shop Collection</button>
         </div>
     </header>
 
     <!-- Hero -->
     <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
-            <!-- Trust Badges -->
-            <div class="flex flex-wrap gap-3 mb-6">
-                <span class="bg-green-100 text-green-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-green-200 shadow-sm">✓ 100% Organic</span>
-                <span class="bg-blue-100 text-blue-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-blue-200 shadow-sm">✓ Free Shipping $150+</span>
-                <span class="bg-purple-100 text-purple-700 text-xs font-bold px-4 py-2 rounded-full uppercase tracking-wider border border-purple-200 shadow-sm">✓ 30-Day Returns</span>
+            <span class="bg-zinc-200 text-zinc-800 text-[11px] font-bold px-4 py-1.5 rounded-full uppercase tracking-widest">Autumn / Winter 2026</span>
+            <h1 class="text-5xl md:text-7xl font-cinzel font-bold text-zinc-900 leading-[1.1] mt-6">
+                Elegance in every <span class="italic font-normal">stitch</span>.
+            </h1>
+            <p class="text-zinc-600 mt-6 text-lg leading-relaxed">
+                Minimalist silhouettes, organic linen, and tailored luxury designed for the modern wardrobe.
+            </p>
+            <div class="mt-8 flex space-x-4">
+                <button type="button" onclick="openModal('shopModal')" class="bg-black text-white px-8 py-4 rounded-xl font-bold text-sm tracking-wider uppercase hover:bg-zinc-800 transition cursor-pointer">Explore Catalog</button>
+                <a href="#collection" class="border border-zinc-300 bg-white text-zinc-800 px-8 py-4 rounded-xl font-bold text-sm tracking-wider uppercase hover:bg-zinc-50 transition flex items-center justify-center">New Arrivals</a>
             </div>
-            <span class="text-xs uppercase tracking-widest text-stone-600 font-bold bg-stone-200/80 px-4 py-2 rounded-full border border-stone-300">🔥 Limited Time: 20% OFF First Order</span>
-            <h1 class="text-4xl md:text-6xl font-serif font-semibold tracking-tight mt-6 leading-[1.1]">Timeless elegance, <span class="italic font-normal">redefined</span>.</h1>
-            <p class="text-stone-600 mt-6 text-lg font-light leading-relaxed max-w-lg">Discover sustainable, minimalist apparel crafted from 100% organic linen and virgin wool for the modern wardrobe.</p>
-            
-            <!-- Stats Counter -->
-            <div class="mt-8 flex flex-wrap gap-8 text-center">
-                <div><div class="text-3xl font-extrabold text-stone-900">50,000+</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Happy Customers</div></div>
-                <div><div class="text-3xl font-extrabold text-stone-900">4.9★</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Rating</div></div>
-                <div><div class="text-3xl font-extrabold text-stone-900">100%</div><div class="text-xs text-stone-500 uppercase tracking-wider mt-1">Sustainable</div></div>
-            </div>
-            
-            <div class="mt-8 flex flex-col sm:flex-row gap-4">
-                <a href="#collection" class="bg-stone-900 text-white px-8 py-4 rounded-full text-sm tracking-wider uppercase hover:bg-stone-800 transition shadow-xl text-center">Shop Collection</a>
-                <a href="#features" class="border-2 border-stone-300 bg-white text-stone-900 px-8 py-4 rounded-full text-sm tracking-wider uppercase hover:bg-stone-50 transition text-center">Learn More</a>
-            </div>
-            <p class="mt-4 text-xs text-stone-500 text-center">🎁 Free worldwide shipping on orders over $150</p>
         </div>
         <div class="relative">
-            <div class="absolute -inset-4 bg-gradient-to-tr from-stone-300/30 to-stone-400/30 rounded-[2.5rem] blur-3xl -z-10"></div>
-            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80" alt="Fashion" class="rounded-[2.5rem] shadow-2xl w-full object-cover h-[540px] border-4 border-white floaty kenburns">
-            <div class="absolute top-6 left-6 bg-red-500 text-white text-xs font-bold px-4 py-2 rounded-full shadow-lg">NEW ARRIVAL</div>
-            <div class="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-white/40 shadow-xl">
-                <div class="flex items-center justify-between">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-wider text-stone-600">Trending Now</span>
-                        <p class="text-sm font-bold text-stone-900">Linen Oversized Shirt</p>
-                        <p class="text-stone-700 font-bold">$88.00 <span class="text-stone-400 line-through text-xs">$110.00</span></p>
-                    </div>
-                    <button type="button" onclick="addToCart('Linen Oversized Shirt', '$88.00')" class="bg-stone-900 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-md hover:bg-stone-800 cursor-pointer">Add to Bag</button>
-                </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl border border-zinc-200">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80" alt="Minimalist fashion" class="w-full object-cover h-[500px]">
             </div>
         </div>
     </section>
 
     <!-- Collection -->
-    <section id="collection" class="py-28 bg-white border-t border-stone-200">
+    <section id="collection" class="py-24 bg-white border-t border-zinc-200">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-2xl mx-auto">
-                <span class="text-stone-700 font-bold text-xs uppercase tracking-widest bg-stone-100 px-3.5 py-1.5 rounded-full border border-stone-200">Our Collection</span>
-                <h2 class="text-4xl font-serif font-semibold tracking-tight mt-4">Curated Essentials</h2>
-                <p class="text-stone-500 mt-3 text-lg">Handcrafted pieces designed for effortless everyday styling. <span class="text-stone-900 font-bold">Free shipping on orders $150+</span></p>
+                <h2 class="text-3xl font-cinzel font-bold tracking-wider">Curated Essentials</h2>
+                <p class="text-zinc-500 mt-2">Timeless designs crafted for everyday sophistication.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal group cursor-pointer relative" onclick="addToCart('Linen Oversized Shirt', '$88.00')">
-                    <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">BEST SELLER</div>
-                    <div class="overflow-hidden rounded-2xl bg-stone-100 h-[420px]">
-                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Shirt" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="bg-zinc-50 p-6 rounded-3xl border border-zinc-200 group">
+                    <div class="overflow-hidden rounded-2xl h-80 bg-zinc-200 mb-6">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Silk Dress" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
-                    <div class="flex justify-between items-center mt-4">
-                        <div><h3 class="font-medium text-stone-900">Linen Oversized Shirt</h3><p class="text-stone-500 text-sm">$88.00 <span class="text-stone-400 line-through text-xs">$110.00</span></p></div>
-                        <span class="text-xs bg-stone-900 text-white px-4 py-2 rounded-full font-medium shadow-md hover:bg-stone-800 transition">Add to Bag</span>
-                    </div>
-                </div>
-                <div class="reveal group cursor-pointer relative" onclick="addToCart('Tailored Wool Coat', '$220.00')">
-                    <div class="absolute top-4 left-4 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">PREMIUM</div>
-                    <div class="overflow-hidden rounded-2xl bg-stone-100 h-[420px]">
-                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80" alt="Coat" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    </div>
-                    <div class="flex justify-between items-center mt-4">
-                        <div><h3 class="font-medium text-stone-900">Tailored Wool Coat</h3><p class="text-stone-500 text-sm">$220.00</p></div>
-                        <span class="text-xs bg-stone-900 text-white px-4 py-2 rounded-full font-medium shadow-md hover:bg-stone-800 transition">Add to Bag</span>
+                    <h3 class="font-bold text-lg text-zinc-900">Midnight Silk Slip Dress</h3>
+                    <p class="text-zinc-500 text-sm mt-1">Pure organic mulberry silk with delicate draping.</p>
+                    <div class="flex justify-between items-center mt-6">
+                        <span class="font-extrabold text-lg">$120.00</span>
+                        <button type="button" onclick="addToCart('Midnight Silk Slip Dress', '$120.00')" class="bg-black text-white px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition cursor-pointer">Add to Bag</button>
                     </div>
                 </div>
-                <div class="reveal group cursor-pointer relative" onclick="addToCart('Pleated Midi Skirt', '$95.00')">
-                    <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">NEW</div>
-                    <div class="overflow-hidden rounded-2xl bg-stone-100 h-[420px]">
-                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" alt="Skirt" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="bg-zinc-50 p-6 rounded-3xl border border-zinc-200 group">
+                    <div class="overflow-hidden rounded-2xl h-80 bg-zinc-200 mb-6">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80" alt="Wool Coat" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     </div>
-                    <div class="flex justify-between items-center mt-4">
-                        <div><h3 class="font-medium text-stone-900">Pleated Midi Skirt</h3><p class="text-stone-500 text-sm">$95.00</p></div>
-                        <span class="text-xs bg-stone-900 text-white px-4 py-2 rounded-full font-medium shadow-md hover:bg-stone-800 transition">Add to Bag</span>
+                    <h3 class="font-bold text-lg text-zinc-900">Tailored Cashmere Coat</h3>
+                    <p class="text-zinc-500 text-sm mt-1">Double-faced virgin wool blend for winter refinement.</p>
+                    <div class="flex justify-between items-center mt-6">
+                        <span class="font-extrabold text-lg">$280.00</span>
+                        <button type="button" onclick="addToCart('Tailored Cashmere Coat', '$280.00')" class="bg-black text-white px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition cursor-pointer">Add to Bag</button>
                     </div>
                 </div>
-            </div>
-            
-            <!-- View All CTA -->
-            <div class="text-center mt-12">
-                <a href="#collection" class="bg-stone-900 text-white px-10 py-4 rounded-full text-sm tracking-wider uppercase hover:bg-stone-800 transition shadow-xl inline-block">View Full Collection</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="py-28 bg-stone-100 border-t border-stone-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto">
-                <span class="text-stone-700 font-bold text-xs uppercase tracking-widest bg-stone-200 px-3.5 py-1.5 rounded-full border border-stone-300">Sustainability</span>
-                <h2 class="text-4xl font-serif font-semibold tracking-tight mt-4">Fashion with Purpose</h2>
-                <p class="text-stone-500 mt-3 text-lg">Committed to ethical and sustainable practices</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-white p-8 rounded-3xl border border-stone-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
-                    <div class="text-4xl mb-4">🌿</div>
-                    <h3 class="text-xl font-bold text-stone-900">100% Organic Materials</h3>
-                    <p class="text-stone-600 text-sm mt-2 leading-relaxed">All fabrics are sourced from certified organic farms with zero harmful chemicals.</p>
-                </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-stone-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
-                    <div class="text-4xl mb-4">♻️</div>
-                    <h3 class="text-xl font-bold text-stone-900">Zero Waste Production</h3>
-                    <p class="text-stone-600 text-sm mt-2 leading-relaxed">Our manufacturing process minimizes waste and recycles all fabric scraps.</p>
-                </div>
-                <div class="reveal bg-white p-8 rounded-3xl border border-stone-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
-                    <div class="text-4xl mb-4">🤝</div>
-                    <h3 class="text-xl font-bold text-stone-900">Fair Trade Certified</h3>
-                    <p class="text-stone-600 text-sm mt-2 leading-relaxed">Every worker in our supply chain is paid fair wages with safe working conditions.</p>
+                <div class="bg-zinc-50 p-6 rounded-3xl border border-zinc-200 group">
+                    <div class="overflow-hidden rounded-2xl h-80 bg-zinc-200 mb-6">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" alt="Linen Blazer" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-lg text-zinc-900">Relaxed Linen Blazer</h3>
+                    <p class="text-zinc-500 text-sm mt-1">Breathable French linen tailored for effortless styling.</p>
+                    <div class="flex justify-between items-center mt-6">
+                        <span class="font-extrabold text-lg">$160.00</span>
+                        <button type="button" onclick="addToCart('Relaxed Linen Blazer', '$160.00')" class="bg-black text-white px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition cursor-pointer">Add to Bag</button>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Reviews Section -->
-    <section id="reviews" class="py-28 bg-white border-t border-stone-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto">
-                <span class="text-stone-700 font-bold text-xs uppercase tracking-widest bg-stone-100 px-3.5 py-1.5 rounded-full border border-stone-200">Customer Love</span>
-                <h2 class="text-4xl font-serif font-semibold tracking-tight mt-4">What Our Customers Say</h2>
-                <p class="text-stone-500 mt-3 text-lg">Real reviews from our happy customers</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-                <div class="reveal bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:shadow-xl hover:border-stone-300 transition">
-                    <div class="text-stone-700 font-bold mb-4">★★★★★</div>
-                    <p class="text-stone-600 text-sm leading-relaxed">"The linen shirt is absolutely perfect. The quality is exceptional and it fits beautifully. Will definitely order again!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-stone-200 font-bold flex items-center justify-center text-stone-700">EW</div>
-                        <div>
-                            <h4 class="font-bold text-stone-900 text-sm">Emma Wilson</h4>
-                            <p class="text-xs text-stone-400">Verified Buyer</p>
-                        </div>
-                    </div>
+    <!-- Lookbook Section -->
+    <section id="lookbook" class="py-24 bg-zinc-100/50 border-t border-zinc-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-cinzel font-bold tracking-wider">Fall Lookbook 2026</h2>
+            <p class="text-zinc-500 mt-2">Editorial styling inspired by urban minimalism.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 text-left">
+                <div class="rounded-3xl overflow-hidden border border-zinc-200 bg-white p-6 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=80" alt="Look 1" class="w-full h-72 object-cover rounded-2xl mb-4">
+                    <h4 class="font-bold text-xl text-zinc-900">Monochrome Evening Elegance</h4>
+                    <p class="text-zinc-600 text-sm mt-2">A masterclass in tonal dressing featuring our structured cashmere outerwear and silk layers.</p>
                 </div>
-                <div class="reveal bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:shadow-xl hover:border-stone-300 transition">
-                    <div class="text-stone-700 font-bold mb-4">★★★★★</div>
-                    <p class="text-stone-600 text-sm leading-relaxed">"Sustainable fashion that actually looks amazing. The wool coat is my favorite piece now. Highly recommend!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-stone-300 font-bold flex items-center justify-center text-stone-700">JT</div>
-                        <div>
-                            <h4 class="font-bold text-stone-900 text-sm">James Taylor</h4>
-                            <p class="text-xs text-stone-400">Verified Buyer</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="reveal bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:shadow-xl hover:border-stone-300 transition">
-                    <div class="text-stone-700 font-bold mb-4">★★★★★</div>
-                    <p class="text-stone-600 text-sm leading-relaxed">"Fast shipping, beautiful packaging, and the quality exceeded my expectations. Love this brand!"</p>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-stone-200 font-bold flex items-center justify-center text-stone-700">SM</div>
-                        <div>
-                            <h4 class="font-bold text-stone-900 text-sm">Sophie Martinez</h4>
-                            <p class="text-xs text-stone-400">Verified Buyer</p>
-                        </div>
-                    </div>
+                <div class="rounded-3xl overflow-hidden border border-zinc-200 bg-white p-6 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Look 2" class="w-full h-72 object-cover rounded-2xl mb-4">
+                    <h4 class="font-bold text-xl text-zinc-900">Casual Weekend Tailoring</h4>
+                    <p class="text-zinc-600 text-sm mt-2">Effortless linen separates paired with relaxed silhouettes for refined weekend comfort.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="shopModal" style="display: none;" class="fixed inset-0 z-50 items-center justify-center bg-zinc-950/70 backdrop-blur-md p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-8 relative border border-zinc-200">
+            <button type="button" onclick="closeModal('shopModal')" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-500 hover:bg-zinc-200 font-bold">✕</button>
+            <h3 class="text-2xl font-cinzel font-bold text-zinc-900">VIP Private Fitting</h3>
+            <p class="text-zinc-500 text-sm mt-1">Book an appointment at our flagship showroom.</p>
+            <form onsubmit="handleShop(event)" class="mt-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1">Full Name</label>
+                    <input required type="text" class="w-full px-4 py-3 rounded-xl border border-zinc-300 focus:ring-2 focus:ring-black focus:outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1">Phone Number</label>
+                    <input required type="tel" class="w-full px-4 py-3 rounded-xl border border-zinc-300 focus:ring-2 focus:ring-black focus:outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-1">Preferred Date</label>
+                    <input required type="date" class="w-full px-4 py-3 rounded-xl border border-zinc-300 focus:ring-2 focus:ring-black focus:outline-none text-sm">
+                </div>
+                <button type="submit" class="w-full bg-black text-white py-3.5 rounded-xl font-bold uppercase tracking-wider text-xs hover:bg-zinc-800 transition">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Offer + Price Section -->
+    <section class="py-16 bg-zinc-900 text-white text-center border-t border-zinc-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-4xl font-cinzel font-extrabold mb-2">Get 10% Off Today</h3>
+            <p class="text-zinc-400 text-sm mb-8">Your business name will go here - This is a live demo</p>
+            <a href="https://wa.me/message/36ED2AJDYDUPB1" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-10 py-4 rounded-2xl shadow-xl transition transform hover:scale-105">Get This Website</a>
         </div>
     </section>
 
     <!-- Footer -->
-    
-    <!-- Newsletter -->
-    <section class="py-14 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white">
-        <div class="max-w-3xl mx-auto px-6 text-center">
-            <h3 class="text-2xl font-extrabold tracking-tight">Stay in the Loop</h3>
-            <p class="text-slate-400 text-sm mt-2">Weekly tips, exclusive offers, and new arrivals — straight to your inbox.</p>
-            <form onsubmit="handleNews(event)" class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-                <input id="newsEmail" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-2xl text-sm text-slate-900 bg-white/95 focus:outline-none focus:ring-2 focus:ring-white/50">
-                <button type="submit" class="bg-white text-slate-900 px-7 py-3.5 rounded-2xl text-sm font-bold hover:bg-slate-100 transition cursor-pointer whitespace-nowrap">Subscribe ✉️</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="bg-white border-t border-stone-200 py-20 text-center">
-        <div class="text-xl font-extrabold tracking-widest uppercase mb-4">AuraVogue</div>
-        <p class="text-stone-600 text-sm">&copy; 2026 AuraVogue Apparel. All rights reserved.</p>
-        <p class="mt-3 text-[11px] font-bold uppercase tracking-widest text-slate-400">💎 Commercial License Included • Instant Download • Free Lifetime Updates</p>
-        <div class="mt-8 inline-block bg-stone-100 border border-stone-200 px-8 py-5 rounded-3xl text-sm text-stone-700 shadow-sm max-w-xl">
-            🚀 <strong class="text-stone-900 font-bold">Love this fashion store template?</strong>
-            <br>Get your custom clothing store built by <strong class="text-stone-900 font-bold">Umama Tech Group</strong>.
-            <br>Contact us at <a href="mailto:support.umamatech@gmail.com" class="font-bold underline text-stone-900">support.umamatech@gmail.com</a>
+    <footer id="about" class="bg-white border-t border-zinc-200 py-16 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="font-cinzel font-bold text-lg text-zinc-900">Umama Fashion House</span>
+            <p class="text-zinc-500 text-sm mt-2">&copy; 2026 Umama Fashion House. All rights reserved.</p>
+            <div class="mt-8 inline-block bg-zinc-50 border border-zinc-200 px-6 py-4 rounded-2xl text-sm text-zinc-700">
+                🚀 Custom fashion & eCommerce website solutions built by <strong class="text-black">Umama Tech Group</strong>.
+                Contact: <a href="mailto:support.umamatech@gmail.com" class="font-bold text-black underline">support.umamatech@gmail.com</a>
+            </div>
         </div>
     </footer>
 
     <script>
-        let cartCount = 0;
-        function addToCart(item, price) { cartCount++; document.getElementById('cartCount').innerText = cartCount; showToast(`🎉 Added ${item} (${price}) to bag!`); }
-        function openBag() { showToast(`Your shopping bag has ${cartCount} items. Checkout coming soon!`); }
-        function showToast(msg) { const t = document.getElementById('toast'); document.getElementById('toast-message').innerText = msg; t.style.display = 'flex'; setTimeout(() => t.style.display = 'none', 5000); }
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    </script>
-
-    <!-- WhatsApp -->
-    <a href="https://wa.me/15550001234" target="_blank" rel="noopener" title="Chat on WhatsApp" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-[#25D366] shadow-2xl flex items-center justify-center hover:scale-110 hover:-translate-y-1 transition">
-        <span class="text-2xl">💬</span>
-    </a>
-    <!-- Theme Toggle -->
-    <button id="themeToggle" onclick="toggleTheme()" title="Toggle dark / light mode" class="fixed top-24 right-5 z-40 w-11 h-11 rounded-full bg-white/90 backdrop-blur border border-slate-200 shadow-xl flex items-center justify-center text-lg hover:scale-110 transition">🌙</button>
-
-    <script>
-        function toggleTheme() {
-            const h = document.documentElement;
-            const on = h.classList.toggle('theme-dark');
-            localStorage.setItem('uxTheme', on ? 'dark' : 'light');
-            const b = document.getElementById('themeToggle');
-            if (b) b.innerText = on ? '☀️' : '🌙';
+        function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+        function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+        function addToCart(item, price) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').innerText = `Added ${item} (${price}) to bag!`;
+            toast.style.display = 'flex';
+            setTimeout(() => { toast.style.display = 'none'; }, 4000);
         }
-        (function(){
-            if (localStorage.getItem('uxTheme') === 'dark') {
-                document.documentElement.classList.add('theme-dark');
-                const b = document.getElementById('themeToggle');
-                if (b) b.innerText = '☀️';
-            }
-        })();
-        function handleNews(e) {
+        function handleShop(e) {
             e.preventDefault();
-            showToast('🎉 Subscribed! Welcome aboard — check your inbox for a gift.');
-            document.getElementById('newsEmail').value = '';
+            closeModal('shopModal');
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').innerText = 'Fitting appointment confirmed successfully!';
+            toast.style.display = 'flex';
+            setTimeout(() => { toast.style.display = 'none'; }, 4000);
         }
     </script>
 </body>
